@@ -35,7 +35,7 @@ Eine Datei pro Tag: `daten/JJJJ-MM-TT.json`, UTF-8. `scripts/pruefen.py` prüft 
 | `id` | ja | Kleinbuchstaben, Ziffern, Bindestriche, höchstens 40 Zeichen, eindeutig am Tag. Wird zum Anker auf der Website. |
 | `bereich` | ja | `wissenschaft`, `innenpolitik`, `raumfahrt`, `aussenpolitik` oder `wirtschaft` |
 | `wichtigkeit` | ja | ganze Zahl 1 bis 5, siehe REDAKTION.md |
-| `titel` | ja | höchstens 90 Zeichen |
+| `titel` | ja | höchstens 75 Zeichen, damit er im kleinen Widget ganz zu lesen ist |
 | `kurz` | ja | höchstens 160 Zeichen, steht im Widget |
 | `text` | ja | höchstens 1600 Zeichen, steht auf der Website |
 | `einordnung` | nein | höchstens 400 Zeichen |

@@ -47,7 +47,7 @@ Das Widget zeigt die Punkte nach Wichtigkeit, je nach Größe nur die obersten. 
 
 - Deutsch, sachlich, in eigenen Worten. Keine längeren Zitate, keine Absätze aus Artikeln übernehmen.
 - Politik streng neutral: was passiert ist und was daraus folgt, ohne Wertung und ohne Partei zu ergreifen.
-- `titel`: der Stichpunkt, höchstens etwa 8 Wörter, ohne Punkt am Ende.
+- `titel`: der Stichpunkt, höchstens etwa 8 Wörter und 75 Zeichen, ohne Punkt am Ende. Keine Wörter über 15 Buchstaben, wenn es sich vermeiden lässt.
 - `kurz`: ein Halbsatz Hintergrund, etwa 15 Wörter. Das steht im Widget.
 - `text`: die Fassung für die Website, 3 bis 6 Sätze. Was ist passiert, was ist neu daran, was folgt daraus. Bei Innenpolitik gern etwas ausführlicher. Absätze mit einer Leerzeile trennen.
 - `einordnung`: optional, ein Satz, warum das wichtig ist.

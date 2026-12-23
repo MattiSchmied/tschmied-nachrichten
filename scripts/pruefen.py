@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 FORMAT = 1
 SEITE = "https://tschmied.de/nachrichten/"
 BEREICHE = ["wissenschaft", "innenpolitik", "raumfahrt", "aussenpolitik", "wirtschaft"]
-LAENGE = {"titel": 90, "kurz": 160, "text": 1600, "einordnung": 400, "ueberblick": 400, "name": 60}
+LAENGE = {"titel": 75, "kurz": 160, "text": 1600, "einordnung": 400, "ueberblick": 400, "name": 60}
 TAG = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 BERLIN = ZoneInfo("Europe/Berlin")
