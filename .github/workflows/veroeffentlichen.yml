@@ -1,0 +1,54 @@
+name: Nachrichten veröffentlichen
+
+on:
+  push:
+    branches: [main]
+    paths: ['daten/**', 'scripts/**', '.github/workflows/**']
+  workflow_dispatch:
+    inputs:
+      alle:
+        description: Alle Tage neu hochladen, nicht nur die letzten 7
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nachrichten
+  cancel-in-progress: false
+
+jobs:
+  veroeffentlichen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Dateien prüfen
+        run: python3 scripts/pruefen.py
+      - name: Zugang prüfen
+        env:
+          FTP_USER: ${{ secrets.NACHRICHTEN_FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.NACHRICHTEN_FTP_PASSWORD }}
+        shell: bash
+        run: |
+          if [[ -z "$FTP_USER" || -z "$FTP_PASSWORD" ]]; then
+            echo "::error::Die Secrets NACHRICHTEN_FTP_USER und NACHRICHTEN_FTP_PASSWORD fehlen."
+            exit 1
+          fi
+      - name: Verschlüsselt zu netcup übertragen
+        env:
+          NACHRICHTEN_FTP_USER: ${{ secrets.NACHRICHTEN_FTP_USER }}
+          NACHRICHTEN_FTP_PASSWORD: ${{ secrets.NACHRICHTEN_FTP_PASSWORD }}
+          ALLE: ${{ inputs.alle }}
+        shell: bash
+        run: python3 scripts/hochladen.py $([[ "$ALLE" == true ]] && echo --alle)
+      - name: Veröffentlichte Version prüfen
+        shell: bash
+        run: |
+          erwartet=$(python3 -c "import json; print(json.load(open('ausgabe/heute.json'))['datum'])")
+          live=$(curl --fail --silent --show-error https://tschmied.de/nachrichten/daten/heute.json | python3 -c "import json, sys; print(json.load(sys.stdin)['datum'])")
+          [[ "$erwartet" == "$live" ]] || { echo "::error::Online steht $live statt $erwartet."; exit 1; }
+          echo "Online: Briefing vom $live"
