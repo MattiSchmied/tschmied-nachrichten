@@ -1,0 +1,226 @@
+{
+  "format": 1,
+  "datum": "2026-12-23",
+  "erstellt": "2026-12-23T22:51:28+01:00",
+  "ueberblick": "In der Ukraine hat die erste von drei kurzen Waffenruhen begonnen, ob sie überall hält, ist noch offen. SpaceX fängt erstmals beide Stufen des Starship in einer Mission auf, und Deutschland stellt zum Jahreswechsel seine Grenzkontrollen um.",
+  "punkte": [
+    {
+      "id": "waffenruhe-ukraine-weihnachten",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "Erste von drei Waffenruhen in der Ukraine beginnt",
+      "kurz": "Seit Mittwoch 22.01 Uhr sollen die Waffen 48 Stunden schweigen, zwei weitere Pausen sind geplant.",
+      "text": "Im Ukraine-Krieg ist am Mittwoch um 22.01 Uhr deutscher Zeit die erste von drei kurzen Waffenruhen in Kraft getreten. Das russische Verteidigungsministerium meldete, auf Befehl von Präsident Putin werde das Feuer eingestellt, Kiew hatte die vereinbarten Zeiten bestätigt. Die von den USA vermittelte Pause gilt 48 Stunden, zwei weitere sind zum Jahreswechsel und zum orthodoxen Weihnachtsfest am 6. und 7. Januar geplant.\n\nOb überall an der Front Ruhe herrscht, war zunächst offen. In den Stunden davor hatte Russland die Ukraine noch schwer angegriffen, allein aus Kiew, Saporischschja und der Region Dnipropetrowsk wurden zusammen mindestens 13 Tote gemeldet. Eine längere Waffenruhe als Einstieg in Verhandlungen, wie die Ukraine sie wollte, lehnte Moskau ab.",
+      "einordnung": "Die Pausen sind befristet, zeigen aber, ob sich beide Seiten an Absprachen halten.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/feuerpausen-ueber-jahreswechsel-erste-von-drei-waffenruhen-im-ukraine-krieg-beginnt/100279916.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/internationales/dpa-feuerpausen-uber-jahreswechsel-erste-von-drei-waffenruhen-im-ukraine-krieg-beginnt-16447640.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451835/"
+        }
+      ]
+    },
+    {
+      "id": "starship-beide-stufen",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 5,
+      "titel": "Starship: Erstmals beide Raketenstufen aufgefangen",
+      "kurz": "SpaceX holt beim 16. Testflug Booster und Raumschiff in einer Mission am Startturm zurück.",
+      "text": "SpaceX hat beim 16. Testflug der Riesenrakete Starship erstmals beide Stufen in einer einzigen Mission mit den Greifarmen des Startturms aufgefangen. Die Rakete startete am Montag in Starbase im US-Bundesstaat Texas, der Booster kehrte nach rund sechs Minuten zurück. Das Raumschiff blieb mehr als 22 Stunden unterwegs, umrundete die Erde 14 Mal und wurde am Dienstag ebenfalls gefangen.\n\nUnterwegs setzte es 24 Starlink-Satelliten aus. Beim vorigen Flug im November war nur der Fang der Oberstufe gelungen, der Booster ging verloren. Offen ist noch, wann geborgene Stufen erneut fliegen und ob das Auftanken im All klappt, das für die geplanten Mondflüge der NASA nötig ist.",
+      "einordnung": "Eine vollständig wiederverwendbare Rakete könnte Flüge ins All deutlich billiger machen.",
+      "quellen": [
+        {
+          "name": "Spektrum der Wissenschaft",
+          "url": "https://www.spektrum.de/news/starship-erstmals-beide-raketenstufen-aufgefangen/2360161"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/digital/aktuelles/id_101589430/historischer-erfolg-spacex-faengt-erstmals-komplette-starship-rakete-auf.html"
+        }
+      ]
+    },
+    {
+      "id": "afd-pruefung-bund-lehnt-ab",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Merz lehnt Arbeitsgruppe zu AfD-Verbot ab",
+      "kurz": "Der Bundesrat hatte sie mit zwölf Ländern gefordert, nun müssten die Länder allein prüfen.",
+      "text": "Der Bund beteiligt sich nicht an einer gemeinsamen Arbeitsgruppe mit den Ländern, die ein mögliches Verbotsverfahren gegen die AfD prüfen soll. Bundeskanzler Friedrich Merz (CDU) bestätigte damit im Podcast „Machtwechsel“ die Linie von Innenminister Alexander Dobrindt (CSU). Der Bundesrat hatte die Gruppe am 18. Dezember mit den Stimmen von zwölf der 16 Länder gefordert, auch fünf CDU-Ministerpräsidenten waren dafür. Sie sollte ergebnisoffen prüfen und bis zum 1. November 2027 berichten.\n\nMerz verweist darauf, dass der Bundesrat selbst einen Verbotsantrag stellen kann. Dobrindt hält es für rechtlich zwingend, auch das AfD-regierte Sachsen-Anhalt zu beteiligen, und befürchtet, dass vertrauliche Erkenntnisse abfließen. Er schlägt stattdessen ein unabhängiges Gremium aus sechs Richtern vor. Aus der SPD kommt Kritik, Hamburg fordert den Bund zur Zusammenarbeit auf. Ob die Länder nun ohne den Bund prüfen, ist offen.",
+      "einordnung": "Über ein Parteiverbot entscheidet allein das Bundesverfassungsgericht, beantragen können es Bundestag, Bundesrat und Bundesregierung.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+        },
+        {
+          "name": "LTO",
+          "url": "https://www.lto.de/recht/hintergruende/h/afd-bund-laender-arbeitsgruppe-verbot-parteiverbot-merz-dobrindt-veto-blockade"
+        },
+        {
+          "name": "Newstime",
+          "url": "https://newstime.joyn.de/themen/politik/merz-afd-verbot-kommission-bund-laender-236090"
+        }
+      ]
+    },
+    {
+      "id": "grenzkontrollen-ab-januar",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Ab Januar weniger feste Grenzkontrollen",
+      "kurz": "Die Bundespolizei fahndet dafür mehr mobil im Grenzraum, Zurückweisungen soll es weiter geben.",
+      "text": "Deutschland stellt seine Grenzkontrollen zum 1. Januar um. Nach Angaben des Bundesinnenministeriums gibt es dann weniger feste Kontrollstellen und dafür mehr mobile Fahndung in einem 30 Kilometer breiten Streifen vor der Grenze. Rund 12.000 Bundespolizisten bleiben im Einsatz, auch Zurückweisungen sollen weitergehen. Das Ministerium begründet den Schritt mit gesunkenen Asylbewerberzahlen und erwartet kürzere Wartezeiten.\n\nKontrollen an allen Landgrenzen gibt es seit September 2024. Das Verwaltungsgericht Dresden gab im November zwei Klägern recht, die gegen Kontrollen an den Grenzen zu Tschechien und Polen vorgegangen waren, das Ministerium kündigte Rechtsmittel an. Polen und EU-Migrationskommissar Magnus Brunner begrüßten die Änderung. Bei der EU sind die Kontrollen bis zum 15. März angemeldet, bis dahin will die Regierung über das weitere Vorgehen entscheiden.",
+      "einordnung": "Die Kontrollen enden damit nicht, sie ändern vor allem ihre Form.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/asylpolitik-deutschland-vollzieht-kurswechsel-bei-grenzkontrollen/100279991.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-migration-ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen-16446749.html"
+        },
+        {
+          "name": "taz",
+          "url": "https://taz.de/Nach-Ankuendigung-des-Innenministeriums/!6240898/"
+        }
+      ]
+    },
+    {
+      "id": "karlsruhe-elternunterhalt",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Karlsruhe bestätigt Grenze beim Elternunterhalt",
+      "kurz": "Kinder zahlen erst ab 100.000 Euro Jahreseinkommen für die Pflege, sieben Kommunen scheitern.",
+      "text": "Das Bundesverfassungsgericht hat eine Beschwerde von sieben Städten und Kreisen aus Nordrhein-Westfalen gegen das Angehörigen-Entlastungsgesetz zurückgewiesen. Der Beschluss vom 1. Dezember wurde am Dienstag veröffentlicht (Az. 2 BvR 31/21). Damit bleibt es dabei: Kinder pflegebedürftiger Eltern müssen erst Unterhalt zahlen, wenn ihr Jahreseinkommen über 100.000 Euro liegt.\n\nDie Kommunen, darunter Köln, Düsseldorf und Bonn, sahen einen unzulässigen Durchgriff des Bundes auf ihre Aufgaben. Das Gericht entschied, dass ihnen die Hilfe zur Pflege durch Landesrecht übertragen wurde und nicht durch den Bund. Die Mehrkosten bleiben damit bei den Kommunen. Der Städtetag fordert, dass der Bund künftig für Mehrkosten aufkommt, die er durch seine Gesetze auslöst.",
+      "einordnung": "Für Familien ändert sich nichts, der Streit über die Kosten der Pflege geht politisch weiter.",
+      "quellen": [
+        {
+          "name": "tagesschau",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html"
+        },
+        {
+          "name": "LTO",
+          "url": "https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht"
+        },
+        {
+          "name": "Deutscher Städtetag",
+          "url": "https://www.staedtetag.de/presse/pressemeldungen/2026/angehoerigen-entlastungsgesetz"
+        }
+      ]
+    },
+    {
+      "id": "un-pollard-uebergang",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 4,
+      "titel": "UN bekommen Übergangschefin Catherine Pollard",
+      "kurz": "Der Sicherheitsrat fand keine Nachfolge für Guterres, nun führt erstmals eine Frau die UN.",
+      "text": "Die UN-Vollversammlung hat am Mittwoch Catherine Pollard als vorübergehende Generalsekretärin bestätigt. Die Diplomatin aus Guyana, bisher Untergeneralsekretärin, führt die Vereinten Nationen ab Januar für zwei Monate, als erste Frau in diesem Amt. António Guterres scheidet zum Jahresende nach zwei Amtszeiten aus.\n\nDer Sicherheitsrat hatte sich trotz monatelanger Beratungen nicht auf eine Nachfolge geeinigt. Als Favoritinnen galten Rebeca Grynspan aus Costa Rica und Lana Nusseibeh aus den Vereinigten Arabischen Emiraten, beide scheiterten am Widerstand von Vetomächten. Die UN-Charta sieht einen solchen Fall nicht vor. Die Entscheidung über eine dauerhafte Besetzung ist damit nur verschoben.",
+      "einordnung": "Laut Fachleuten bestimmt der Rat zum ersten Mal wegen Uneinigkeit eine kommissarische Leitung.",
+      "quellen": [
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/internationales/dpa-guterres-nachfolge-historisch-ubergangs-generalsekretarin-fur-un-bestatigt-16450884.html"
+        },
+        {
+          "name": "onvista",
+          "url": "https://www.onvista.de/news/2026/12-23-un-pollard-als-uebergangs-generalsekretaerin-bestaetigt-0-10-26596566"
+        },
+        {
+          "name": "Newstime",
+          "url": "https://newstime.joyn.de/themen/politik/patt-im-sicherheitsrat-catherine-pollard-uebernimmt-die-un-kommissarisch-235518"
+        }
+      ]
+    },
+    {
+      "id": "ki-beweis-bsd-vermutung",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "KI legt Beweis für Millennium-Problem vor",
+      "kurz": "Eine Computerprüfung bestätigt den Beweis zur Zahlentheorie, durchgearbeitet ist er noch nicht.",
+      "text": "OpenAI hat in der Nacht zum 20. Dezember einen von seiner KI erzeugten Beweis zur Vermutung von Birch und Swinnerton-Dyer vorgelegt. Sie gehört zu den sieben Millennium-Problemen der Mathematik und handelt von elliptischen Kurven. Der Text umfasst rund 900 Seiten, dazu kommt eine Fassung mit fast 2,1 Millionen Zeilen, die ein Computer Schritt für Schritt prüfen kann.\n\nDer Mathematiker Andrew Sutherland vom MIT und andere haben diese maschinelle Fassung unabhängig bestätigt. Im Detail durchgearbeitet haben Fachleute den Beweis noch nicht, und die verwendete Methode ist bisher nicht vollständig verstanden. Der Standard berichtet zudem, dass der Beweis nur einen Teil der Vermutung abdeckt.",
+      "einordnung": "Die Mathematik muss klären, wie sie mit Beweisen umgeht, die Maschinen prüfen, bevor Menschen sie verstehen.",
+      "quellen": [
+        {
+          "name": "Spektrum der Wissenschaft",
+          "url": "https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796"
+        },
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"
+        },
+        {
+          "name": "Der Standard",
+          "url": "https://www.derstandard.at/story/3000000355273/drittes-millenniumsproblem-der-mathematik-durch-ki-geloest"
+        }
+      ]
+    },
+    {
+      "id": "gehirn-dritter-daumen",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Gehirn nimmt Roboterdaumen schnell an",
+      "kurz": "Nach Minuten lässt sich damit tasten, nach einer Woche ähnelt er im Gehirn einem Finger.",
+      "text": "Das Gehirn kann einen zusätzlichen künstlichen Daumen überraschend schnell nutzen. Das zeigt eine Studie der Universität Cambridge mit rund 100 Freiwilligen, die in Nature Communications erschienen ist. Die Teilnehmenden trugen einen Daumen aus dem 3D-Drucker und steuerten ihn über Drucksensoren unter den großen Zehen. Schon nach wenigen Minuten konnten sie damit greifen und tasten, obwohl das Gerät nichts direkt ans Gehirn meldet. Die Information kommt nur indirekt über die Handkante.\n\nNach einer Woche Training ähnelte das Muster des Daumens im Tastzentrum des Gehirns dem der eigenen Finger, wie MRT-Aufnahmen zeigten. Wie das genau funktioniert, muss noch erforscht werden.",
+      "einordnung": "Die Studie zeigt, wie anpassungsfähig das erwachsene Gehirn bei technischen Körperteilen ist.",
+      "quellen": [
+        {
+          "name": "Bild der Wissenschaft",
+          "url": "https://wissenschaft.de/artikel/wie-unser-gehirn-mit-einem-dritten-daumen-umgeht"
+        },
+        {
+          "name": "Gizmodo",
+          "url": "https://gizmodo.com/people-wore-a-robotic-extra-thumb-for-a-week-heres-what-it-did-to-their-brains-2000855348"
+        }
+      ]
+    },
+    {
+      "id": "hydrothermalfelder-indik",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "14 neue heiße Quellfelder im Indischen Ozean",
+      "kurz": "Deutsche Forschende finden Schwarze Raucher in bis zu 3680 Metern Tiefe, reich an Metallen.",
+      "text": "Ein Team der Bundesanstalt für Geowissenschaften und Rohstoffe hat im Indischen Ozean 14 bisher unbekannte Hydrothermalfelder entdeckt. An solchen Stellen tritt extrem heißes, mineralreiches Wasser aus dem Meeresboden, oft durch Schlote aus Mineralien. Die Felder liegen in 2375 bis 3680 Metern Tiefe im deutschen Erkundungsgebiet, in dem zuvor zwei bekannt waren. Neun der neuen Felder sind noch aktiv.\n\nDas Team kartierte den Meeresboden mit Sonar, suchte nach chemischen Spuren im Tiefenwasser und nahm Proben, die unter anderem Kupfer enthalten. Wie viel Metall dort insgesamt lagert, lässt sich daraus nicht ableiten, weil nur die Oberfläche beprobt wurde. Die Studie erschien in Scientific Reports.",
+      "einordnung": "Die Funde sind auch für den Tiefseebergbau interessant, der umstritten ist.",
+      "quellen": [
+        {
+          "name": "Bild der Wissenschaft",
+          "url": "https://wissenschaft.de/artikel/schwarze-raucher-neue-hydrothermalfelder-im-indischen-ozean-entdeckt"
+        },
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/schwarze-raucher-grosse-hydrothermalfelder-im-indischen-ozean-wurden-entdeckt/"
+        }
+      ]
+    },
+    {
+      "id": "santorini-beben-ursache",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Was die Bebenserie bei Santorini auslöste",
+      "kurz": "Magma und eine fast lautlos gleitende Verwerfung wirkten laut einem neuen Modell zusammen.",
+      "text": "Anfang 2025 erschütterten Tausende Erdbeben die Region um die griechische Insel Santorini, das stärkste hatte die Magnitude 5,2. Ein Team um John Wilding vom Caltech beschreibt nun in Science Advances eine Kettenreaktion als Ursache. Demnach stieg erst der Druck unter Santorini, dann drang Magma des benachbarten Unterwasservulkans Kolumbo seitlich in einen Riss ein. Das veränderte die Spannung im Gestein und ließ eine Verwerfung weitgehend lautlos gleiten.\n\nDiese Bewegung entsprach rechnerisch einem Beben der Stärke 6,2, verteilt auf etwa einen Monat. Das Team kombinierte dafür Messungen von Beben mit Radar- und Positionsdaten von Satelliten. Der Ablauf ist ein Modell, einzelne Schritte sind nicht direkt belegt.",
+      "einordnung": "Die Forschenden folgern, dass Vulkane und Verwerfungen gemeinsam und großräumiger überwacht werden sollten.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/geologische-kettenreaktion-hat-tausende-erdbeben-bei-santorini-ausgeloest/"
+        },
+        {
+          "name": "Science Advances",
+          "url": "https://www.science.org/doi/10.1126/sciadv.aec3198"
+        }
+      ]
+    }
+  ]
+}
