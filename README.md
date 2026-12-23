@@ -5,17 +5,11 @@ Das tägliche Briefing für [tschmied.de/nachrichten](https://tschmied.de/nachri
 ## Ablauf
 
 1. Jeden Morgen schreibt eine geplante Aufgabe nach [REDAKTION.md](REDAKTION.md) eine Datei `daten/JJJJ-MM-TT.json` im [Format](FORMAT.md) und pusht sie auf `main`.
-2. Der Workflow **Nachrichten veröffentlichen** prüft alle Dateien mit `scripts/pruefen.py`. Eine fehlerhafte Datei geht nie online.
-3. `scripts/hochladen.py` überträgt über FTPES nur die Tagesdateien der letzten 7 Tage, `index.json` und `heute.json`. Ein Lauf dauert unter einer Minute.
-4. Die Seite `/nachrichten/` aus dem Repo tschmied-de lädt diese Dateien im Browser. Das Widget liest `heute.json`.
+2. Der Workflow **Nachrichten prüfen** prüft hier jede Änderung mit `scripts/pruefen.py`.
+3. Im Repo tschmied-de holt der Workflow **Nachrichten übernehmen** die Dateien morgens mehrmals ab, prüft sie dort noch einmal mit seiner eigenen Kopie des Prüfskripts und lädt nur JSON nach `/nachrichten/daten/`. Eine fehlerhafte Datei geht nie online.
+4. Die Seite `/nachrichten/` lädt diese Dateien im Browser. Das Widget liest `heute.json`.
 
-Dieses Repo hat bewusst keinen Zugriff auf die übrige Website. Wer hier schreiben darf, kann höchstens die Nachrichten-Dateien ändern.
-
-## Einrichtung
-
-1. Bei netcup einen zusätzlichen FTP-Benutzer anlegen, dessen Basisordner ausschließlich `/tschmied.de/httpdocs/nachrichten/daten` ist.
-2. Unter **Settings → Secrets and variables → Actions** die Secrets `NACHRICHTEN_FTP_USER` und `NACHRICHTEN_FTP_PASSWORD` dieses Kontos anlegen.
-3. Die Seite `/nachrichten/` einmal mit dem normalen Workflow von tschmied-de veröffentlichen. Sie bringt die `.htaccess` für den Datenordner mit.
+Dieses Repo enthält nur Daten und Regeln, keine Zugangsdaten. Code von hier wird beim Veröffentlichen nie ausgeführt.
 
 ## Lokal prüfen
 
@@ -23,4 +17,4 @@ Dieses Repo hat bewusst keinen Zugriff auf die übrige Website. Wer hier schreib
 python3 scripts/pruefen.py
 ```
 
-Braucht nur Python 3.9 oder neuer, keine Pakete. Unter **Actions → Nachrichten veröffentlichen → Run workflow** lassen sich mit „Alle Tage“ auch ältere Tage erneut hochladen.
+Braucht nur Python 3.9 oder neuer, keine Pakete. Ändert sich das Format, muss `scripts/pruefen.py` hier und `scripts/nachrichten_pruefen.py` in tschmied-de gleich bleiben.

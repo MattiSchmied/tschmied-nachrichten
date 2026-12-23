@@ -142,13 +142,21 @@ def kompakt(daten):
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--daten", default="daten")
     parser.add_argument("--ausgabe", default="ausgabe")
-    ziel = Path(parser.parse_args().ausgabe)
-    dateien = sorted(Path("daten").glob("*.json"))
+    argumente = parser.parse_args()
+    ziel = Path(argumente.ausgabe)
+    dateien = sorted(Path(argumente.daten).glob("*.json"))
+    if len(dateien) > 4000:
+        melde(argumente.daten, f"{len(dateien)} Dateien, erlaubt sind 4000")
+        dateien = []
     tage = []
     for pfad in dateien:
         if not TAG.match(pfad.stem):
             melde(pfad.as_posix(), "Dateiname muss JJJJ-MM-TT.json sein")
+            continue
+        if pfad.is_symlink() or not pfad.is_file() or pfad.stat().st_size > 200_000:
+            melde(pfad.as_posix(), "muss eine normale Datei unter 200 KB sein")
             continue
         tag = pruefe_tag(pfad)
         if tag:
