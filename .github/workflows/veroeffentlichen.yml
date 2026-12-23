@@ -48,6 +48,7 @@ jobs:
       - name: Veröffentlichte Version prüfen
         shell: bash
         run: |
+          if [[ ! -f ausgabe/heute.json ]]; then echo "Noch kein Briefing, nur index.json hochgeladen."; exit 0; fi
           erwartet=$(python3 -c "import json; print(json.load(open('ausgabe/heute.json'))['datum'])")
           live=$(curl --fail --silent --show-error https://tschmied.de/nachrichten/daten/heute.json | python3 -c "import json, sys; print(json.load(sys.stdin)['datum'])")
           [[ "$erwartet" == "$live" ]] || { echo "::error::Online steht $live statt $erwartet."; exit 1; }
