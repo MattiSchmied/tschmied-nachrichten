@@ -19,3 +19,28 @@ jobs:
           persist-credentials: false
       - name: Dateien prüfen
         run: python3 scripts/pruefen.py
+
+  # Startet nach jeder geprüften Änderung auf main den Upload in tschmied-de. Der Schlüssel darf dort nur
+  # Workflows starten, keinen Code ändern. Fehlt er, holt tschmied-de die Daten zu seinen festen Zeiten ab.
+  weitergeben:
+    needs: pruefen
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Upload in tschmied-de starten
+        env:
+          SCHLUESSEL: ${{ secrets.TSCHMIED_DE_START }}
+        shell: bash
+        run: |
+          if [[ -z "$SCHLUESSEL" ]]; then
+            echo "::warning::Das Secret TSCHMIED_DE_START fehlt. tschmied-de holt die Daten erst zu seinen festen Zeiten ab."
+            exit 0
+          fi
+          curl --fail-with-body --silent --show-error --retry 3 --max-time 20 \
+            -H "Authorization: Bearer $SCHLUESSEL" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            -d '{"ref":"main"}' \
+            https://api.github.com/repos/MattiSchmied/tschmied-de/actions/workflows/nachrichten.yml/dispatches
+          echo "Upload in tschmied-de gestartet."
