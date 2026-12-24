@@ -1,0 +1,194 @@
+{
+  "format": 1,
+  "datum": "2026-12-24",
+  "erstellt": "2026-12-24T06:32:20+01:00",
+  "ueberblick": "Die Bundesnetzagentur verteilt die Kosten der Stromnetze ab 2029 neu, und die FDP-Basis stimmt für Mehrheiten auch mit AfD-Stimmen. An der ISS beginnt heute eine dringende Reparatur. In der Ukraine scheint die Waffenruhe in den ersten Stunden weitgehend zu halten.",
+  "punkte": [
+    {
+      "id": "netzentgelte-reform-2029",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Netzkosten: Ab 2029 zahlen auch Stromerzeuger",
+      "kurz": "Die Bundesnetzagentur ordnet die Netzentgelte neu, auch Haushalte mit Solaranlage zahlen etwas mehr.",
+      "text": "Die Bundesnetzagentur hat am Mittwoch eine neue Ordnung für die Stromnetzentgelte veröffentlicht. Ab 2029 beteiligen sich erstmals auch Stromerzeuger und Betreiber großer Speicher an den Netzkosten, die 2027 bei rund 39 Milliarden Euro liegen. Neue Anlagen zahlen anfangs voraussichtlich 4 bis 7 Euro pro Kilowatt und Jahr. Langfristig sollen so bis zu 2 Milliarden Euro jährlich zusammenkommen. Bestehende Kraftwerke, Wind- und Solarparks sind ab Inbetriebnahme 20 Jahre lang ausgenommen.\n\nHaushalte mit eigener Solaranlage zahlen künftig einen höheren Grundpreis. Die Behörde rechnet mit weniger als 100 Euro im Jahr, ein Solarverband hält bis zu 165 Euro für möglich und erwartet Klagen. Balkonkraftwerke bleiben ausgenommen. Nötig wurde die Reform durch ein Urteil des Europäischen Gerichtshofs. Über Sonderentgelte für die Industrie soll 2027 entschieden werden.",
+      "einordnung": "Netzentgelte machen rund 30 Prozent der Stromkosten eines Haushalts aus.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/energie-bundesnetzagentur-beteiligt-stromerzeuger-ab-2029-an-netzkosten/100279970.html"
+        },
+        {
+          "name": "pv magazine",
+          "url": "https://www.pv-magazine.de/2026/12/23/agnes-festlegung-veroeffentlicht-bestandsschutz-fuer-grossspeicher-nur-noch-bis-31-12/"
+        },
+        {
+          "name": "IWR",
+          "url": "https://www.iwr.de/news/bundesnetzagentur-verteilt-netzkosten-in-milliardenhoehe-neu-einspeiser-und-speicher-zahlen-ab-2029-mit-news40274"
+        }
+      ]
+    },
+    {
+      "id": "fdp-votum-mehrheiten-afd",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "FDP-Basis lässt Mehrheiten mit AfD-Stimmen zu",
+      "kurz": "76,3 Prozent stimmen für den Kurs von Parteichef Kubicki, ein Viertel der Mitglieder nahm teil.",
+      "text": "Die FDP will eigene Anträge in Parlamenten künftig auch dann zur Abstimmung stellen, wenn sie nur mit Stimmen der AfD eine Mehrheit finden. In einer Mitgliederbefragung stimmten 76,3 Prozent dafür und 23,7 Prozent dagegen. Beteiligt haben sich 15.013 Mitglieder, das sind 24,8 Prozent. Die Befragung lief vom 11. bis 23. Dezember. Der Text spricht allgemein von Parteien der politischen Ränder und nennt AfD und Linke nicht ausdrücklich.\n\nParteichef Wolfgang Kubicki hatte für ein Ja geworben, die Europaabgeordnete Marie-Agnes Strack-Zimmermann für ein Nein. Generalsekretär Martin Hagen sagte, das Ergebnis bedeute keine Annäherung an die AfD. Absprachen und Koalitionen mit extremistischen Parteien bleiben ausgeschlossen. Die FDP sitzt seit 2025 nicht mehr im Bundestag, aber noch in vier Landtagen.",
+      "einordnung": "Praktische Folgen hat der Beschluss zunächst in Nordrhein-Westfalen, Hessen, Bremen und Schleswig-Holstein, wo die FDP im Parlament sitzt.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/fdp-afd-abstimmung-zusammenarbeit-100.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-fdp-basis-stimmt-fur-mehrheiten-auch-mithilfe-der-afd-16450781.html"
+        }
+      ]
+    },
+    {
+      "id": "waffenverfahren-sachsen-anhalt",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Sachsen-Anhalt setzt Waffenentzug bei AfD aus",
+      "kurz": "Rund 100 Verfahren gegen Parteimitglieder ruhen, bis das Ministerium die AfD neu bewertet hat.",
+      "text": "In Sachsen-Anhalt ruhen vorerst die Verfahren, in denen AfD-Mitgliedern die Waffenerlaubnis entzogen werden soll. Das hat der neue Innenminister Matthias Büttner (AfD) am Dienstag angekündigt, betroffen sind nach seinen Angaben rund 100 Fälle. Er begründet den Schritt damit, dass sein Ministerium die Einstufung des Landesverbands als gesichert rechtsextremistisch neu prüft. Das Ergebnis soll Anfang 2027 vorliegen.\n\nDas Verwaltungsgericht Magdeburg hatte den Entzug bei AfD-Mitgliedern im März 2025 für rechtmäßig erklärt, das Oberverwaltungsgericht bestätigte das im August 2026. Die Gerichte stützten sich dabei nicht allein auf die Einstufung, sondern werteten das Material selbst aus. Ein Experte für Waffenrecht weist darauf hin, dass die Behörden eine Erlaubnis widerrufen müssen, wenn die Zuverlässigkeit fehlt. Das Ministerium erklärt, die Verfahren würden später fortgeführt und die Gerichtsbeschlüsse dabei beachtet.",
+      "einordnung": "Der Verfassungsschutz ist in Sachsen-Anhalt eine Abteilung des Innenministeriums, der Minister kann ihm Weisungen geben.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html"
+        },
+        {
+          "name": "Hersfelder Zeitung",
+          "url": "https://www.hersfelder-zeitung.de/politik/waffenbesitz-sachsen-anhalt-stoppt-verfahren-bei-afd-mitgliedern-zr-94651811.html"
+        }
+      ]
+    },
+    {
+      "id": "iss-kuehlung-ausfall",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 4,
+      "titel": "ISS: Reparatur im All an Heiligabend",
+      "kurz": "Eine Kühlpumpe ist ausgefallen, zwei Astronauten steigen heute gegen 13:30 Uhr aus.",
+      "text": "Auf der Internationalen Raumstation ist am Montag einer der beiden äußeren Kühlkreisläufe ausgefallen. Nach einer Spannungsspitze schaltete eine Ammoniakpumpe ab und ließ sich nicht wieder starten. Die Besatzung ist laut NASA sicher, der zweite Kreislauf arbeitet normal. Weniger wichtige Geräte wurden abgeschaltet, vor allem in den Modulen Harmony, Columbus und Kibo.\n\nHeute gegen 13:30 Uhr deutscher Zeit sollen der US-Astronaut Anil Menon und der Kanadier Joshua Kutryk mit dem Austausch der rund 350 Kilogramm schweren Pumpe beginnen. Ein zweiter Einsatz ist für den 26. Dezember geplant, ein dritter bei Bedarf für den 29. Dezember. Solche Pumpen wurden bereits 2010 und 2013 im All ersetzt.",
+      "einordnung": "Bis zur Reparatur fehlt die Reserve: Fiele auch der zweite Kreislauf aus, müsste die Besatzung im schlimmsten Fall vorzeitig zurückkehren.",
+      "quellen": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html"
+        }
+      ]
+    },
+    {
+      "id": "voyager-1-messdaten",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 3,
+      "titel": "Voyager 1 liefert wieder Messdaten",
+      "kurz": "Nach gut einem Monat Ausfall forscht die fernste Sonde der Menschheit im interstellaren Raum weiter.",
+      "text": "Die Raumsonde Voyager 1 sendet wieder wissenschaftliche Messdaten zur Erde. Seit dem 14. November war nur noch ihr Trägersignal angekommen. Am 8. Dezember kehrten zunächst die technischen Daten zurück, nachdem das Team den Bordcomputer für die Datenaufbereitung auf seine normalen Einstellungen gebracht hatte. Am 19. Dezember trafen die ersten Messwerte ein, wie die NASA am Dienstag mitteilte.\n\nAnfang 2027 will das Team noch prüfen, ob eine Uhr an Bord neu gestellt werden muss. Voyager 1 startete 1977 und ist inzwischen mehr als einen Lichttag entfernt. Ein Funkbefehl braucht also rund 24 Stunden bis zur Sonde, die Antwort noch einmal so lange.",
+      "einordnung": "Voyager 1 und ihre Schwestersonde Voyager 2 haben als einzige aktive Sonden den interstellaren Raum erreicht.",
+      "quellen": [
+        {
+          "name": "MyNewsLA",
+          "url": "https://mynewsla.com/life/2026/12/22/voyager-1-resumes-sending-science-data-to-earth/"
+        }
+      ]
+    },
+    {
+      "id": "trump-eisenkot-treffen",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Trump trifft Israels neuen Premier Eisenkot",
+      "kurz": "Einen Angriffsplan gegen den Iran gibt es vorerst nicht, offen bleibt der Streit um US-Militärhilfe.",
+      "text": "US-Präsident Donald Trump hat in der Nacht zum Mittwoch deutscher Zeit in Florida erstmals Israels neuen Ministerpräsidenten Gadi Eisenkot empfangen, der seit dem 10. Dezember im Amt ist. Hauptthema war der Iran. Beide sagten, es gebe keinen unmittelbaren Plan für neue Militärschläge, ein gemeinsames Team soll eine Strategie ausarbeiten.\n\nIm Gazastreifen will Eisenkot zunächst Trumps Friedensrat die Entwaffnung der Hamas überlassen. Scheitert das, würde Trump ein israelisches Vorgehen unterstützen. Trump erwartet außerdem, dass Israel besetztes Gebiet in Syrien zurückgibt, Eisenkot lehnt einen Abzug derzeit aus Sicherheitsgründen ab. Ungelöst ist auch die Militärhilfe: Trump will die jährlich rund 3,8 Milliarden Dollar streichen, Eisenkot nennt ein plötzliches Ende ein ernstes Problem.",
+      "einordnung": "Das Treffen zeigt, wo die neue israelische Regierung mit Washington übereinstimmt und wo nicht.",
+      "quellen": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+        },
+        {
+          "name": "finanzen.at",
+          "url": "https://www.finanzen.at/nachrichten/rohstoffe/roundup-3-trump-trifft-eisenkot-kein-konkreter-plan-fuer-iran-angriffe-1036851564"
+        }
+      ]
+    },
+    {
+      "id": "usa-china-handelspakt",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 3,
+      "titel": "USA und China verlängern Handelspakt",
+      "kurz": "Die Vereinbarung von Busan gilt laut Washington sechs Monate länger, bis zum 10. Juli 2027.",
+      "text": "Die USA und China verlängern ihre Handelsvereinbarung nach US-Angaben um sechs Monate bis zum 10. Juli 2027. Das teilten Finanzminister Scott Bessent und der Handelsbeauftragte Jamieson Greer am Mittwoch mit. Der Pakt war im Oktober 2025 im südkoreanischen Busan geschlossen worden. Die USA verzichten darin auf neue Technologie-Beschränkungen, China blockiert im Gegenzug die Ausfuhr Seltener Erden nicht.\n\nEine Bestätigung aus Peking lag in den ersten Berichten nicht vor. Neuer Streit ist möglich: Der US-Kongress hat strengere Exportregeln für Halbleitertechnik beschlossen, die Trump noch nicht unterschrieben hat. China droht für diesen Fall mit Vergeltung.",
+      "einordnung": "Seltene Erden aus China sind auch für viele Industriezweige außerhalb der USA unverzichtbar.",
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451914/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+        }
+      ]
+    },
+    {
+      "id": "statine-junge-erwachsene",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Statine könnten schon unter 40 schützen",
+      "kurz": "Junge Menschen mit hohem Risiko hatten mit den Blutfettsenkern seltener schwere Herz-Kreislauf-Leiden.",
+      "text": "Blutfettsenker aus der Gruppe der Statine könnten auch jungen Erwachsenen mit hohem Risiko für Herz und Gefäße nützen. Darauf deutet eine Studie der Universität Hongkong in den Annals of Internal Medicine hin. Das Team wertete Gesundheitsdaten von 19.900 Menschen zwischen 18 und 39 Jahren aus. Wer dauerhaft Statine nahm, hatte über fünf Jahre seltener schwere Folgen verkalkter Gefäße als Menschen ohne das Mittel. Das Risiko für Muskelbeschwerden stieg leicht.\n\nBei der Sterblichkeit zeigte sich nur eine Tendenz. Die Studie ahmt mit vorhandenen Patientendaten ein Experiment nach, beweist also keine Ursache. Für gesunde junge Menschen ohne erhöhtes Risiko sagt sie nichts aus, und zu Nutzen und Risiken über Jahrzehnte fehlen noch Daten.",
+      "einordnung": "Die Studie stützt eine Abwägung im Einzelfall, keine allgemeine Empfehlung für junge Menschen.",
+      "quellen": [
+        {
+          "name": "EurekAlert",
+          "url": "https://www.eurekalert.org/news-releases/1156105"
+        },
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm"
+        }
+      ]
+    },
+    {
+      "id": "hitzerekorde-vorhersage",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Hitzerekorde teils ein Jahr vorher absehbar",
+      "kurz": "Der Zustand des Pazifiks verrät in Teilen der Tropen, ob neue Rekorde drohen, auch für 2027.",
+      "text": "Regionale Hitzerekorde lassen sich in manchen Gegenden bis zu ein Jahr im Voraus abschätzen. Das zeigt ein Team um Paolo De Luca vom Supercomputing-Zentrum Barcelona in Nature Communications. Es prüfte rückblickend für die Jahre 1971 bis 2024, wie gut Klimamodelle Rekorde treffen, wenn sie mit dem gemessenen Zustand der Meere starten. Am besten gelang das im Norden Südamerikas, in Westafrika und auf dem Festland Südostasiens.\n\nBesonders viele Rekorde gab es 1973, 1983, 1998, 2010 und 2024, all diese Jahre begannen mit einem El Niño. Weil derzeit wieder ein ungewöhnlich starker El Niño herrscht, erwartet das Team für 2027 in großen Teilen der Welt neue Rekorde. Die Methode hat Grenzen: Nur auf etwa zehn Prozent der Landfläche waren die Wahrscheinlichkeiten deutlich besser als ohne Modell, und den Zeitpunkt einer Hitzewelle nennt sie nicht.",
+      "einordnung": "Frühe Hinweise könnten Landwirtschaft und Gesundheitsdiensten in den Tropen helfen, sich vorzubereiten.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/hitzerekorde-lassen-sich-bis-zu-ein-jahr-im-voraus-vorhersagen/"
+        }
+      ]
+    },
+    {
+      "id": "schoeningen-alte-dna",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "300.000 Jahre altes Erbgut aus Niedersachsen",
+      "kurz": "Knochen aus Schöningen liefern die ältesten Gendaten von Auerochse, Waldelefant, Rothirsch und Reh.",
+      "text": "Forschende der Universität Tübingen haben aus rund 300.000 Jahre alten Knochen aus Schöningen in Niedersachsen Erbgut gewonnen. Es sind die ältesten bekannten Gendaten von Auerochse, Europäischem Waldelefant, Rothirsch und Reh. Das Team um Cosimo Posth und Arianna Weingarten untersuchte sechs Proben aus dem harten Knochen um das Innenohr und berichtet darüber in Current Biology.\n\nDemnach lebte die letzte gemeinsame mütterliche Vorfahrin der Schöninger Auerochsen und der heutigen Hausrinder vor etwa 440.000 Jahren, rund 100.000 Jahre früher als gedacht. Ausgewertet wurde vor allem das Erbgut der Mitochondrien, das nur die mütterliche Linie zeigt. Vom übrigen Erbgut blieb nur wenig erhalten.",
+      "einordnung": "DNA hält sich im Freiland meist viel schlechter als in Höhlen oder Dauerfrost, der Fund ist deshalb ungewöhnlich.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/biowissen/300-000-jahre-alte-knochen-beleuchten-die-evolution-von-vier-saeugetierlinien/"
+        },
+        {
+          "name": "Universität Tübingen, idw",
+          "url": "https://idw-online.de/de/news883048"
+        }
+      ]
+    }
+  ]
+}
