@@ -6,7 +6,7 @@ Das tägliche Briefing für [tschmied.de/nachrichten](https://tschmied.de/nachri
 
 1. Jeden Morgen schreibt eine geplante Aufgabe nach [REDAKTION.md](REDAKTION.md) eine Datei `daten/JJJJ-MM-TT.json` im [Format](FORMAT.md) und pusht sie auf `main`.
 2. Der Workflow **Nachrichten prüfen** prüft hier jede Änderung mit `scripts/pruefen.py` und startet danach sofort den Upload in tschmied-de.
-3. Im Repo tschmied-de holt der Workflow **Nachrichten übernehmen** die Dateien ab, sobald er gestartet wird, und zur Sicherheit morgens noch mehrmals nach Zeitplan. Er prüft sie dort noch einmal mit seiner eigenen Kopie des Prüfskripts und lädt nur JSON nach `/nachrichten/daten/`. Eine fehlerhafte Datei geht nie online.
+3. Im Repo tschmied-de holt der Workflow **Nachrichten übernehmen** die Dateien ab, sobald er gestartet wird, und zur Reserve einmal am Vormittag nach Zeitplan. Er prüft sie dort noch einmal mit seiner eigenen Kopie des Prüfskripts und lädt nur JSON nach `/nachrichten/daten/`. Eine fehlerhafte Datei geht nie online.
 4. Die Seite `/nachrichten/` lädt diese Dateien im Browser. Das Widget liest `heute.json`.
 
 Dieses Repo enthält nur Daten und Regeln, keine FTP-Zugangsdaten. Code von hier wird beim Veröffentlichen nie ausgeführt.
