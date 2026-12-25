@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "datum": "2026-12-25",
+  "erstellt": "2026-12-25T06:32:39+01:00",
+  "ueberblick": "Die Waffenruhe in der Ukraine hält weitgehend, eine Ausweitung lehnt Putin ab. Auf der ISS klemmt eine Leitung, die Reparatur geht am Samstag weiter. In Sachsen-Anhalt verlangt der Richterbund vom AfD-Justizminister eine Erklärung, und das Kindergeld steigt nicht pünktlich zum Januar.",
+  "punkte": [
+    {
+      "id": "waffenruhe-verlaengerung",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "Waffenruhe hält weitgehend, Putin gegen Ausweitung",
+      "kurz": "Selenskyj will eine Pause bis nach dem orthodoxen Weihnachtsfest, Moskau verweist auf die Absprachen.",
+      "text": "Die erste der drei Waffenruhen in der Ukraine hat an Heiligabend nach Angaben beider Seiten weitgehend gehalten. Selenskyj meldete keine russischen Luftangriffe mehr, aber zivile Tote in Orten nahe der Front. Moskau warf Kiew 346 Verstöße vor, Putin nannte sie unbedeutend. Unabhängig prüfen lassen sich die Angaben nicht. Die Pause endet heute um 22.01 Uhr.\n\nSelenskyj schlug vor, aus den drei Pausen eine durchgehende Waffenruhe bis in den Januar zu machen. Deutschland, Frankreich und Großbritannien unterstützen das. Putin lehnte ab, eine Ausweitung sei nicht Teil seiner Absprachen mit US-Präsident Trump. Er hält auch an dem Ziel fest, den gesamten Donbass einzunehmen, Selenskyj schließt Gebietsabtretungen aus.",
+      "einordnung": "Nach dem Ende der Pause wird sich zeigen, ob die Angriffe im früheren Umfang zurückkehren.",
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451966/"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/ukraine/id_101591976/krieg-in-der-ukraine-putin-bremst-weihnachtshoffnung.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"
+        },
+        {
+          "name": "Salzburger Nachrichten",
+          "url": "https://www.sn.at/politik/weltpolitik/weihnachtswaffenruhe-in-der-ukraine-haelt-weitgehend-art-691027"
+        }
+      ]
+    },
+    {
+      "id": "justizministerium-sachsen-anhalt",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Richterbund verlangt Erklärung von AfD-Minister",
+      "kurz": "Sachsen-Anhalts Justizminister Brämer soll einen Vorbestraften zum Büroleiter gemacht haben.",
+      "text": "Der Deutsche Richterbund fordert von Sachsen-Anhalts Justizminister Bennet Brämer (AfD) eine Erklärung zu seiner Personalpolitik. Medien berichten, er habe einen früheren Landeschef der Jungen Alternative aus Nordrhein-Westfalen zum Leiter seines Büros gemacht. Das Landgericht Köln hatte den Mann 2024 wegen gefährlicher Körperverletzung und Unfallflucht zu sieben Monaten Haft auf Bewährung verurteilt, das Urteil ist rechtskräftig. Er hatte 2019 nach einer AfD-Veranstaltung einen Gegendemonstranten angefahren.\n\nDas Ministerium bestätigt nur, dass ein Büroleiter eingestellt wurde, und erklärt, alle gesetzlichen Vorgaben seien beachtet worden. Der Richterbund will wissen, ob bei Einstellungen in der Justiz weiter allein Eignung und Leistung zählen. Er verlangt außerdem ein Mitspracherecht der Justiz, das bundesweit im Richtergesetz stehen könnte. In Sachsen-Anhalt geht in den nächsten zehn Jahren fast die Hälfte der Richter und Staatsanwälte in den Ruhestand.",
+      "einordnung": "Weil viele Stellen neu besetzt werden, hat die Personalpolitik des Ministeriums langfristige Folgen für die Justiz im Land.",
+      "quellen": [
+        {
+          "name": "Legal Tribune Online",
+          "url": "https://www.lto.de/recht/nachrichten/n/richterbund-sachsen-justiz-anhalt-personal-bennet-braemer-rechtsextremismus"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-richterbund-fordert-erklarung-von-sachsen-anhalts-afd-justizminister-bramer-16451223.html"
+        },
+        {
+          "name": "LTO zum Urteil",
+          "url": "https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-justizminister-bennet-braemer-verurteilter-gewalttaeter-felix-cassel-buerochef"
+        }
+      ]
+    },
+    {
+      "id": "kindergeld-verzoegert",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Kindergeld steigt nicht pünktlich zum Januar",
+      "kurz": "Die Koalition streitet über die Steuerreform, vorerst bleibt es bei 259 Euro pro Kind.",
+      "text": "Das Kindergeld steigt zum 1. Januar nicht wie geplant von 259 auf 267 Euro im Monat. Die Erhöhung steht im Entwurf der Einkommensteuerreform, über den der Bundestag vor der Weihnachtspause nicht mehr abgestimmt hat. Die Familienkassen zahlen deshalb vorerst den alten Betrag. Auch andere Entlastungen bei der Einkommensteuer verschieben sich.\n\nGrund ist ein Streit in der Koalition. Die Union will einem höheren Reichensteuersatz nur zustimmen, wenn zugleich Regeln im Arbeitsrecht gelockert werden. Ihr Angebot, Kindergeld und Freibeträge vorzuziehen, fand keine Zustimmung. Unionsfraktionschef Thorsten Frei hält einen Beschluss im Januar für möglich, auch rückwirkend zum Jahresbeginn. Fest zugesagt ist das nicht. Die Grünen verlangen nun eine verbindliche Zusage und wollen sonst im neuen Jahr einen Antrag im Bundestag stellen.",
+      "quellen": [
+        {
+          "name": "Stuttgarter Nachrichten",
+          "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/kindergeld-erhoehung-auf-267-verzoegert-sich-79872017.html"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/schwarz-rot-verschiebt-steuerreform-diese-entlastungen-fallen-zum-jahreswechsel-aus-10705436"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/politik/kindergeld-steigt-verspaetet-gruene-fordern-rueckwirkend-acht-euro/70698811"
+        }
+      ]
+    },
+    {
+      "id": "iss-pumpe-klemmt",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 4,
+      "titel": "ISS-Reparatur stockt: Leitung klemmt",
+      "kurz": "Die defekte Kühlpumpe sitzt noch fest, am Samstag folgt der nächste Versuch.",
+      "text": "Die Reparatur des Kühlsystems der Internationalen Raumstation ist an Heiligabend nur teilweise gelungen. Anil Menon (NASA) und Joshua Kutryk (Kanada) arbeiteten 6 Stunden und 20 Minuten im All, konnten die ausgefallene Pumpe aber nicht ausbauen. Der Anschluss einer dünnen Ammoniakleitung ließ sich weder mit einem Schraubenschlüssel noch mit einer Brechstange lösen.\n\nZwei der vier Kühlleitungen und drei der fünf Stromkabel sind getrennt. Ingenieure am Boden suchen nun nach einem Weg, den Anschluss zu lösen. Der nächste Einsatz ist für Samstag geplant. Für die sieben Menschen an Bord besteht laut NASA keine Gefahr, der zweite Kühlkreislauf arbeitet.",
+      "einordnung": "Bis zur Reparatur fehlt die Reserve: Fiele auch der zweite Kreislauf aus, müsste der US-Teil der Station fast ganz abgeschaltet werden.",
+      "quellen": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3451973/"
+        }
+      ]
+    },
+    {
+      "id": "china-mondlandung-2027",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 3,
+      "titel": "China plant 2027 Testlandung auf dem Mond",
+      "kurz": "Die Landefähre Lanyue soll ohne Besatzung landen und wieder abheben.",
+      "text": "China will 2027 seine Mondfähre für Menschen erstmals im Einsatz testen. Lanyue-1 soll ohne Besatzung auf dem Mond landen und von dort wieder abheben. Starten soll sie mit der neuen, 90 Meter hohen Rakete Langer Marsch 10. Das geht aus dem Jahresplan der chinesischen Raumfahrtbehörde hervor, der am Donnerstag bekannt wurde und acht Missionen umfasst.\n\nDazu gehören ein Testflug der neuen Rakete und der erste Flug des Raumschiffs Mengzhou zur Raumstation Tiangong, ebenfalls ohne Besatzung. Auch die im August verschobene Sonde Chang'e-7 soll 2027 starten und am Südpol des Mondes nach Wasser suchen. Bis 2030 will China Menschen auf den Mond bringen.",
+      "einordnung": "Die Testlandung gilt als wichtige Probe vor einer bemannten Mission.",
+      "quellen": [
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/china-plans-uncrewed-lunar-landing-and-ascent-test-in-2027/"
+        },
+        {
+          "name": "FlightGlobal",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/long-march-10-and-mengzhou-1-flight-tests-among-chinese-missions-for-2027/"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
+        }
+      ]
+    },
+    {
+      "id": "anschlag-pakistan-khyber",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Pakistan: Mindestens 27 Tote bei Anschlag",
+      "kurz": "Ein Selbstmordattentäter traf eine Trauerfeier im Nordwesten, niemand bekannte sich.",
+      "text": "Bei einem Selbstmordanschlag auf eine Trauerfeier im Nordwesten Pakistans sind am Donnerstag mindestens 27 Menschen getötet worden. Mehr als 40 wurden verletzt, viele davon schwer. Der Täter zündete seinen Sprengsatz während des Totengebets im Distrikt Khyber an der Grenze zu Afghanistan. Es ist einer der schwersten Anschläge im Land seit Jahren.\n\nBekannt hat sich zunächst niemand. Die Polizei der Provinz macht die pakistanischen Taliban (TTP) verantwortlich, die eine Beteiligung bestreiten. Der Anschlag fällt in eine angespannte Lage: Kurz zuvor hatte Pakistan Ziele in Afghanistan bombardiert.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/pakistan-anschlag-tote-verletzte-100.html"
+        },
+        {
+          "name": "The Nation",
+          "url": "https://www.nation.com.pk/25-Dec-2026/suicide-bombing-funeral-kills-27-wounds-40-khyber"
+        }
+      ]
+    },
+    {
+      "id": "lernen-in-einem-schritt",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Wie das Gehirn aus einem Erlebnis lernt",
+      "kurz": "Lange elektrische Signale verändern Nervenzellen in der Hirnrinde von Mäusen sofort.",
+      "text": "Ein Team um Mark Harnett am MIT hat einen Mechanismus gefunden, der schnelles Lernen in der Hirnrinde erklären könnte. Bei Mäusen treten in Nervenzellen der Sehrinde sogenannte Plateau-Potenziale auf, elektrische Signale, die viel länger anhalten als gewöhnliche Nervenimpulse. Danach reagierte die Zelle sofort anders auf Bilder. Bisher kannte man das nur aus dem Hippocampus, einer für das Gedächtnis wichtigen Hirnregion.\n\nDie Signale häuften sich, als die Tiere neu lernen mussten, welches Video eine Belohnung ankündigt. Unterdrückten die Forschenden sie mit Licht, lernten die Mäuse die neue Verknüpfung nicht. Das gängige Modell verlangt dagegen rund hundert genau getaktete Wiederholungen. Ob der Mechanismus auch in anderen Teilen der Hirnrinde und beim Menschen wirkt, ist offen. Die Studie erschien in Nature.",
+      "einordnung": "Der Befund stellt die verbreitete Vorstellung infrage, dass Lernen in der Hirnrinde viele Wiederholungen braucht.",
+      "quellen": [
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        }
+      ]
+    },
+    {
+      "id": "bakterien-teilen-abwehr",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Bakterien teilen Schutz gegen Viren",
+      "kurz": "Ringförmiges Erbgut trägt Abwehrgene weiter, das ist wichtig für Therapien mit Viren.",
+      "text": "Bakterien können Abwehrgene gegen Viren untereinander weitergeben, und zwar offenbar in großem Umfang. Ein Team der Universität Kopenhagen untersuchte fast eine halbe Million Plasmide, kleine Erbgutstücke, die Bakterien austauschen. Sie stammten aus Böden, Wasser, Menschen und Kliniken. Die Plasmide trugen häufiger Gene zur Virenabwehr als Gene für Resistenzen gegen Antibiotika.\n\nDas ist für die Phagentherapie wichtig. Dabei sollen Viren, die Bakterien befallen, Infektionen mit resistenten Keimen bekämpfen. Ein Keim könnte den Schutz dagegen fertig von anderen übernehmen. Die Forschenden betonen, dass die Therapie deshalb nicht scheitern muss, man müsse es aber bei der Entwicklung bedenken. Gesucht wurde nur nach bereits bekannten Genen. Die Studie erschien in Nature Microbiology.",
+      "quellen": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html"
+        }
+      ]
+    },
+    {
+      "id": "methan-enzym-struktur",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Methan-Enzym erstmals im aktiven Zustand gesehen",
+      "kurz": "Nach fast 40 Jahren Suche ist die Struktur des wichtigsten Methan-Erzeugers bekannt.",
+      "text": "Forschende haben erstmals Atom für Atom gezeigt, wie das Enzym aussieht, das den größten Teil des biologisch erzeugten Methans herstellt, während es aktiv ist. Es heißt Methyl-Coenzym-M-Reduktase und kommt in Mikroben vor. Nach der aktiven Form wurde fast 40 Jahre lang gesucht, weil Sauerstoff sie sofort verändert.\n\nDas Team um Stephen Ragsdale von der Universität Michigan züchtete die Kristalle deshalb ohne Sauerstoff und durchleuchtete sie in Kalifornien mit Röntgenstrahlen. Im aktiven Zustand löst sich das Nickelatom im Zentrum vom Protein, an die freie Stelle tritt ein Wassermolekül. Hemmstoffe gegen den Methanausstoß oder eine technische Herstellung sind bisher nur Fernziele. Die Studie erschien in Nature.",
+      "einordnung": "Methan ist ein starkes Treibhausgas, das Enzym daher ein möglicher Ansatzpunkt für den Klimaschutz.",
+      "quellen": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"
+        }
+      ]
+    },
+    {
+      "id": "ideales-glas-modell",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 2,
+      "titel": "Ideales Glas gelingt im Computermodell",
+      "kurz": "Physiker erzeugen einen Zustand, der durch Abkühlen allein nicht erreichbar ist.",
+      "text": "Physiker um Eric Corwin von der Universität Oregon haben am Computer ein ideales Glas in zwei Dimensionen erzeugt. Glas ist ungeordnet wie eine Flüssigkeit und trotzdem fest. Seit 1948 wird über einen Grenzfall diskutiert, in dem es so dicht und stabil gepackt ist wie ein Kristall, ohne dessen Ordnung zu haben. Durch Abkühlen lässt er sich nicht erreichen, weil das theoretisch unendlich lange dauern würde.\n\nDas Team umging das mit einem mathematischen Satz über Kreispackungen. In seinem Modell füllen verschieden große Scheiben etwa 91 Prozent der Fläche, bei üblichen Packungen sind es rund 85 Prozent. In drei Dimensionen oder in einem echten Material ist das noch nicht gelungen. Die Arbeit erschien in den Physical Review Letters.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/physik/ideales-glas-in-zwei-dimensionen-erzeugt/"
+        }
+      ]
+    }
+  ]
+}
