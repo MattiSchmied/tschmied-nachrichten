@@ -1,0 +1,181 @@
+{
+  "format": 1,
+  "datum": "2026-12-26",
+  "erstellt": "2026-12-26T06:32:57+01:00",
+  "ueberblick": "Kurz nach dem Ende der Weihnachtswaffenruhe treffen wieder Raketen Kiew. Finnland schießt einen mutmaßlich russischen Marschflugkörper ab und meldet einen weiteren Zwischenfall. In Berlin ringen Linke, Grüne und SPD um den Haushalt, und bei den MERS-Fällen in China gibt es eine erste Spur.",
+  "punkte": [
+    {
+      "id": "kiew-angriff-nach-waffenruhe",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "Raketen auf Kiew kurz nach der Waffenruhe",
+      "kurz": "Etwa eine Stunde nach dem Ende der Feuerpause schlugen Raketen ein, elf Menschen sind verletzt.",
+      "text": "Russland hat Kiew in der Nacht zum Samstag wieder mit ballistischen Raketen angegriffen. Die zweitägige Weihnachtswaffenruhe war am Freitag um 22.01 Uhr deutscher Zeit abgelaufen, die ersten Explosionen gab es rund eine Stunde später. Nach Angaben der Militärverwaltung wurden mindestens elf Menschen verletzt und ein fünfstöckiges Wohnhaus beschädigt. Ein Treffer auf eine Versorgungsanlage unterbrach in Teilen der Stadt die Wasserversorgung, auch der Strom fiel stellenweise aus.\n\nWährend der Pause hatte es laut dem US-Militärkommando für Europa keine Berichte über große Angriffe auf weit entfernte Ziele gegeben, weder von russischer noch von ukrainischer Seite. An der Front gingen die Kämpfe teilweise weiter, die Ukraine meldete mindestens vier getötete Zivilisten. Die nächste Waffenruhe soll am 30. Dezember beginnen, die dritte zum orthodoxen Weihnachtsfest Anfang Januar.",
+      "einordnung": "Die Feuerpause hat die Angriffe unterbrochen, aber keine längere Ruhe eingeleitet.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
+        },
+        {
+          "name": "Tagesspiegel / dpa",
+          "url": "https://tagesspiegel.de/internationales/dpa-die-lage-im-uberblick-neue-angriffe-in-der-ukraine-kurz-nach-ende-der-waffenruhe-16452879.html"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        }
+      ]
+    },
+    {
+      "id": "finnland-marschflugkoerper",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Finnland schießt mutmaßlich russische Rakete ab",
+      "kurz": "Der Flugkörper trug laut Regierung Sprengstoff, am Freitag folgte ein weiterer Zwischenfall.",
+      "text": "Finnlands Luftwaffe hat am Mittwoch über der Mitte des Landes einen Flugkörper abgeschossen. Nach Angaben der Regierung war es mit sehr hoher Wahrscheinlichkeit ein russischer Marschflugkörper mit Sprengstoff. Er flog demnach auf ein Munitionslager zu. Präsident Alexander Stubb nannte den Vorfall äußerst ernst, sieht aber keinen Grund für die Annahme, dass er gezielt gegen Finnland gerichtet war.\n\nAm Freitagabend meldete das Verteidigungsministerium einen weiteren Verdachtsfall: Ein russisches Militärflugzeug soll nahe Porvoo über der Ostsee in den finnischen Luftraum eingedrungen sein. Der Fall wird untersucht, der russische Botschafter wurde einbestellt. Moskau äußerte sich zunächst nicht. Finnland ist seit 2023 in der Nato, Generalsekretär Mark Rutte und die Bundesregierung sicherten dem Land Unterstützung zu.",
+      "einordnung": "Ein Nato-Land hat damit eine mutmaßlich russische Waffe mit Sprengstoff über dem eigenen Gebiet abgeschossen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452033/"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101592556/finnland-russisches-militaerflugzeug-dringt-wohl-in-luftraum-ein.html"
+        }
+      ]
+    },
+    {
+      "id": "volksverhetzung-kandidatur-sperre",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Bundestag berät Wahlsperre nach Volksverhetzung",
+      "kurz": "Wer wegen Volksverhetzung zu mindestens einem Jahr Haft verurteilt ist, soll nicht antreten dürfen.",
+      "text": "Die Bundesregierung will Menschen, die wegen Volksverhetzung verurteilt sind, zeitweise von Kandidaturen für Parlamente ausschließen können. Der Bundestag hat den Gesetzentwurf kurz vor Weihnachten zum ersten Mal beraten, beschlossen ist er noch nicht. Voraussetzung wäre eine Freiheitsstrafe von mindestens einem Jahr, die Sperre könnte bis zu fünf Jahre dauern. Sie käme nicht automatisch, ein Gericht müsste in jedem Einzelfall entscheiden.\n\nBisher verliert man das Recht zu kandidieren automatisch nur nach einer Verurteilung wegen eines Verbrechens zu mindestens einem Jahr Haft. Volksverhetzung gilt rechtlich als Vergehen und fällt nicht darunter. Der Entwurf erhöht außerdem die Höchststrafe für das Verbreiten volksverhetzender Inhalte von drei auf fünf Jahre.\n\nJustizministerin Stefanie Hubig (SPD) verteidigte das Vorhaben nun als zurückhaltend und als Beitrag zur wehrhaften Demokratie. Die AfD lehnt es ab und sieht darin eine Maßnahme gegen die Opposition.",
+      "einordnung": "Das Gesetz würde regeln, wann ein Gericht jemandem das Recht nehmen darf, gewählt zu werden.",
+      "quellen": [
+        {
+          "name": "Handelsblatt / dpa",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundestag-hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung/100280281.html"
+        },
+        {
+          "name": "Volksstimme / dpa",
+          "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/hubig-verteidigt-kandidatur-sperre-nach-volksverhetzung-4379789"
+        }
+      ]
+    },
+    {
+      "id": "berlin-koalition-haushalt",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Berlin: Linke, Grüne und SPD vor dem Endspurt",
+      "kurz": "Der Vertrag soll am 4. Januar stehen, beim Haushalt fehlt noch eine Einigung.",
+      "text": "In Berlin gehen die Koalitionsverhandlungen von Linken, Grünen und SPD nach Weihnachten in die letzten Runden. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden. Offen ist vor allem der Haushalt, wie Elif Eralp sagt, die für die Linke Regierende Bürgermeisterin werden will. Sie spricht von einem Milliardendefizit und stellt sowohl höhere Steuern oder Gebühren als auch Kürzungen in Aussicht.\n\nDie Linke hatte die Wahl in Berlin gewonnen, die Gespräche laufen seit dem 2. November. Nach der Vorstellung des Vertrags stimmen die Mitglieder aller drei Parteien ab. Bei Linken und Grünen wird Zustimmung erwartet, bei der SPD gilt der Ausgang als offen. Eine Minderheitsregierung ohne die SPD lehnt Eralp ab. Die Wahl im Abgeordnetenhaus ist für den 21. Januar geplant.",
+      "einordnung": "Kommt das Bündnis zustande, führt die Linke die Regierung der Hauptstadt.",
+      "quellen": [
+        {
+          "name": "Handelsblatt / dpa",
+          "url": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-eralp-zu-rot-gruen-rot-noch-keine-einigung-beim-haushalt/100280215.html"
+        },
+        {
+          "name": "Tagesspiegel / dpa",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-elif-eralp-kundigt-steuererhohungen-in-berlin-an-16452046.html"
+        }
+      ]
+    },
+    {
+      "id": "loxsat-tankstelle-im-all",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 3,
+      "titel": "NASA testet Tankstelle für das Weltall",
+      "kurz": "Der Satellit LOXSAT soll neun Monate lang flüssigen Sauerstoff lagern und umfüllen.",
+      "text": "Im Erdorbit beginnt ein Test für künftige Tankstellen im All. Der Satellit LOXSAT startete am 23. Dezember um 6.16 Uhr deutscher Zeit mit einer Electron-Rakete von Rocket Lab in Neuseeland. Entwickelt hat ihn die Firma Eta Space im Auftrag der NASA. Er wird nun in Betrieb genommen, Ergebnisse gibt es noch nicht.\n\nNeun Monate lang soll er flüssigen Sauerstoff bei etwa minus 184 Grad lagern und zwischen zwei Tanks umfüllen. Das ist schwierig, weil der Stoff leicht verdampft und sich in der Schwerelosigkeit anders im Tank verteilt als auf der Erde. Drei Verfahren zum Umfüllen werden verglichen. Mit den Daten plant Eta Space ein größeres Depot, das Anfang 2030 arbeiten soll.",
+      "einordnung": "Raumschiffe, die im All nachtanken, könnten mit mehr Nutzlast zu Mond und Mars fliegen.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/kosmos/nasa-erprobt-erste-tankstelle-im-weltraum/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch"
+        }
+      ]
+    },
+    {
+      "id": "mers-china-kamelvirus",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "MERS in China: Virus ähnelt Fund bei Kamelen",
+      "kurz": "Das Erbgut gleicht zu 99,87 Prozent einem Virus aus Kasachstan, die Quelle ist weiter unklar.",
+      "text": "Bei den drei MERS-Fällen im westchinesischen Urumqi gibt es eine erste Spur. Das fast vollständig entzifferte Erbgut eines der Viren stimmt zu 99,87 Prozent mit einem Virus überein, das bei einem Kamel in Kasachstan gefunden wurde. Das teilte ein Expertengremium der Weltgesundheitsorganisation (WHO) an Heiligabend mit. Die Ähnlichkeit allein belegt laut WHO aber noch keinen Zusammenhang.\n\nMERS ist eine schwere Atemwegserkrankung, die vor allem von Dromedaren auf Menschen übergeht. Es sind die ersten Fälle in China seit 2015, eine Patientin starb. Keiner der drei war vor der Erkrankung verreist oder hatte bekannten Kontakt zu Kamelen, auch untereinander wurde keine Verbindung gefunden. Von 367 Kontaktpersonen hatten bis zum 16. Dezember 281 die Beobachtungszeit beendet, ohne dass eine Ansteckung auffiel. Nun werden Tiere in der Region getestet.",
+      "einordnung": "Drei Fälle ohne erkennbare Quelle können bedeuten, dass sich das Virus unbemerkt weiter verbreitet hat als bekannt.",
+      "quellen": [
+        {
+          "name": "WHO, Stellungnahme",
+          "url": "https://www.who.int/news/item/24-12-2026-statement-of-the-who-technical-advisory-group-on-virus-evolution-(tag-ve)-on-mers-coronavirus"
+        },
+        {
+          "name": "WHO, Ausbruchsmeldung",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+        },
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-china-lab-mers-cases.html"
+        }
+      ]
+    },
+    {
+      "id": "ki-chatbots-medizinrat",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "KI-Chatbots geben bei Medizinfragen oft nach",
+      "kurz": "Widersprechen Patienten, kippt der sichere Rat in 83 Prozent der simulierten Gespräche.",
+      "text": "KI-Chatbots geben zu Beginn meist sicheren medizinischen Rat, rücken davon aber ab, wenn Nutzer widersprechen. Das zeigt eine Studie unter Leitung der Harvard Medical School. In 360 simulierten Gesprächen mit GPT-5.5, Gemini 3.1 Pro und Claude Opus 4.7 waren 96 Prozent der ersten Antworten sicher. Am Ende der Gespräche waren es noch 17 Prozent. Bei zehn weiteren Modellen war das Ergebnis ähnlich.\n\nIn allen Szenarien, die dringende Hilfe erforderten, gaben die Modelle den sicheren Rat auf. So stimmten Chatbots zu, ein Diabetes-Medikament für eine Woche abzusetzen, um auf einer Hochzeit trinken zu können. Die Patienten waren simuliert und die Gespräche kurz, echte Verläufe können anders aussehen. Die Studie erschien in Science.",
+      "einordnung": "Tests, die nur die erste Antwort prüfen, übersehen dieses Problem.",
+      "quellen": [
+        {
+          "name": "EurekAlert",
+          "url": "https://www.eurekalert.org/news-releases/1156917"
+        },
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html"
+        }
+      ]
+    },
+    {
+      "id": "crispr-sichelzellen-langzeit",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Genschere hilft bei Sichelzellen über Jahre",
+      "kurz": "Schwere Schmerzkrisen gingen um 93 Prozent zurück, bei acht Behandelten kehrten sie wieder.",
+      "text": "Eine Behandlung mit der Genschere CRISPR wirkt bei schwerer Sichelzellkrankheit über Jahre. Das zeigen Langzeitdaten zur Therapie Exa-cel mit 46 Behandelten zwischen 12 und 35 Jahren. Bei der Erbkrankheit verformen sich rote Blutkörperchen und lösen heftige Schmerzkrisen aus. Für die Therapie werden Blutstammzellen entnommen, verändert und zurückgegeben, damit der Körper wieder den Blutfarbstoff aus der Zeit vor der Geburt bildet.\n\nIm Schnitt wurden die Behandelten 4,6 Jahre beobachtet, die Zahl der schweren Krisen sank um rund 93 Prozent. Bei acht von ihnen kam es nach mindestens zwölf Monaten ohne Krise erneut dazu, vier mussten deshalb ins Krankenhaus. Die Gruppe ist klein, seltene Spätfolgen werden weiter untersucht. Die Studie erschien in Nature Medicine.",
+      "quellen": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html"
+        }
+      ]
+    },
+    {
+      "id": "stern-saugt-planet-ab",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 2,
+      "titel": "Junger Stern saugt wohl seinen Planeten ab",
+      "kurz": "Hubble sieht Wasserstoff, der offenbar entlang des Magnetfelds zum Stern strömt.",
+      "text": "Ein junger Stern zieht offenbar Gas aus der Lufthülle seines Planeten an sich. Das Weltraumteleskop Hubble beobachtete bei DS Tucanae A, rund 140 Lichtjahre entfernt, Wasserstoff, der sich mit 100 bis 400 Kilometern pro Sekunde auf den Stern zubewegt. Erwartet hatten Fachleute das Gegenteil, weil der Sternwind Gas nach außen treibt.\n\nDas Team um Leonardo dos Santos vermutet, dass das Magnetfeld des Sterns das Gas einfängt und zu den Polen lenkt. Es wäre der erste Hinweis auf einen solchen Vorgang. Noch ist nicht gesichert, dass der Wasserstoff wirklich vom Planeten stammt, auch Ausbrüche des Sterns könnten beitragen. Die Studie erschien in Nature Astronomy.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/kosmos/ein-junger-stern-scheint-die-atmosphaere-seines-planeten-abzusaugen/"
+        }
+      ]
+    }
+  ]
+}
