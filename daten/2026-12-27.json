@@ -1,0 +1,172 @@
+{
+  "format": 1,
+  "datum": "2026-12-27",
+  "erstellt": "2026-12-27T06:33:35+01:00",
+  "ueberblick": "Israel tötet nahe Beirut den Militärchef der Hisbollah, die Waffenruhe im Libanon gerät unter Druck. Die Grünen wollen den Bundestag über eine AfD-Prüfung abstimmen lassen, und Serbien wählt einen Präsidenten. Im Kongo sind mehr als 7000 Menschen an Ebola gestorben.",
+  "punkte": [
+    {
+      "id": "hisbollah-militaerchef-getoetet",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "Israel tötet Militärchef der Hisbollah",
+      "kurz": "Es ist der erste Angriff nahe Beirut seit der Waffenruhe im Juni, die Miliz bestätigt den Tod.",
+      "text": "Israel hat am Samstag südlich von Beirut den Generalstabschef der Hisbollah getötet. Der Luftangriff traf Bilal Abu Issa in einer Wohnung in Dohat al-Hoss, später bestätigte die Miliz seinen Tod. Er galt als Nummer zwei hinter Hisbollah-Chef Naim Kassem.\n\nEs war der erste israelische Angriff im Raum Beirut seit der Waffenruhe vom Juni. Israels Armee sprach von einer unmittelbaren Bedrohung und warf Abu Issa vor, die Miliz militärisch wieder aufzubauen. Die US-Regierung wurde vorab informiert. Nach Angaben der Armee ist es der bedeutendste Einsatz seit dem Amtsantritt der Regierung von Gadi Eisenkot in diesem Monat.\n\nDie Hisbollah weigert sich weiter, ihre Waffen abzugeben, und verlangt zuerst den Abzug israelischer Truppen aus dem Südlibanon. Am Samstag blockierten ihre Anhänger die Zufahrt zum Flughafen von Beirut, zahlreiche Flüge fielen aus.",
+      "einordnung": "Schlägt die Hisbollah zurück, steht die ohnehin brüchige Waffenruhe im Libanon auf dem Spiel.",
+      "quellen": [
+        {
+          "name": "VOL.AT",
+          "url": "https://www.vol.at/israel-hochrangiges-hisbollah-mitglied-im-libanon-getoetet/11700389"
+        },
+        {
+          "name": "Times of Israel (englisch)",
+          "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+        }
+      ]
+    },
+    {
+      "id": "serbien-waehlt-praesidenten",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Serbien wählt heute einen neuen Präsidenten",
+      "kurz": "Favorit ist der Chemieprofessor Saičić, den die Studentenbewegung aufgestellt hat.",
+      "text": "In Serbien wird heute ein neuer Staatspräsident gewählt, die Wahllokale schließen um 20 Uhr. Als Favorit gilt der Chemieprofessor Radomir Saičić, der Kandidat der Studentenbewegung. Gegen ihn treten der scheidende Innenminister Ivica Dačić und der Unternehmer Bogoljub Karić an. Erreicht niemand mehr als die Hälfte der Stimmen, folgt eine Stichwahl.\n\nDie Studentenliste hatte im Oktober die Parlamentswahl gewonnen und damit die lange Vorherrschaft von Aleksandar Vučić beendet. Er durfte nicht erneut als Präsident antreten und ruft zum Boykott auf. Saičić will über einen EU-Beitritt per Referendum abstimmen lassen und lehnt Sanktionen gegen Russland ab.\n\nDie Wahl steht im Schatten der Explosion in einem Sprengstoffwerk in Barič am 12. Dezember mit mindestens 20 Toten. Die Ursache ist nicht geklärt.",
+      "einordnung": "Das Amt ist überwiegend repräsentativ, der Präsident schlägt aber den Regierungschef vor und befehligt die Armee.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html"
+        },
+        {
+          "name": "RTÉ (englisch)",
+          "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+        }
+      ]
+    },
+    {
+      "id": "afd-pruefung-gruppenantrag",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Grüne planen Abstimmung über AfD-Prüfung",
+      "kurz": "Im neuen Jahr sollen die Abgeordneten im Bundestag ohne Fraktionsvorgabe entscheiden.",
+      "text": "Die Grünen bereiten im Bundestag eine Abstimmung darüber vor, ob ein Verbot der AfD geprüft werden soll. Fraktionschefin Katharina Dröge kündigte dafür ein Gruppenverfahren im neuen Jahr an. Eine Einigung mit den anderen Fraktionen war zuvor nicht zustande gekommen.\n\nEin Gruppenantrag wird über Fraktionsgrenzen hinweg gestellt und braucht mindestens 32 Abgeordnete. Beschlossen ist er erst mit einer Mehrheit im Plenum, und die ist offen. Bei Grünen, Linken und SPD gibt es viel Unterstützung. Uneinig sind sie, ob zuerst geprüft oder gleich ein Verbot beantragt werden soll. Ablehnung wird von der AfD und von Teilen der Union erwartet.\n\nDer Bundesrat hatte eine Arbeitsgruppe von Bund und Ländern gefordert, die bis November 2027 prüfen soll. Kanzler Friedrich Merz (CDU) hält ein Verbotsverfahren für falsch. Innenminister Alexander Dobrindt (CSU) schlägt stattdessen ein Gremium aus Richtern vor. Über ein Verbot selbst kann nur das Bundesverfassungsgericht entscheiden.",
+      "einordnung": "Den Antrag in Karlsruhe können nur Bundestag, Bundesrat oder Bundesregierung stellen, deshalb kommt es auf solche Mehrheiten an.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/abgeordnete-sollen-entscheiden-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor/100280382.html"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/id_101593400/gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-abgeordnete-sollen-entscheiden-grune-bereiten-abstimmung-zu-afd-prufung-im-bundestag-vor-16453848.html"
+        }
+      ]
+    },
+    {
+      "id": "rueckfuehrung-syrien-muenchen",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Mutter und Kind nach Syrien zurückgebracht",
+      "kurz": "Ein UN-Ausschuss hatte um Aufschub gebeten, Gerichte hatten die Ablehnung zuvor bestätigt.",
+      "text": "Eine Syrerin und ihre vierjährige Tochter sind am Samstag vom Flughafen München nach Damaskus gebracht worden. Sie waren am 14. November ohne gültige Papiere gelandet und wollten zum Vater, der in Deutschland lebt. Rund sechs Wochen verbrachten sie im Transitbereich, zwei frühere Versuche der Rückführung waren gescheitert.\n\nDas Bundesinnenministerium verweist auf den abgelehnten Asylantrag und darauf, dass Gerichte die Entscheidung mehrfach bestätigt hätten. Das Verwaltungsgericht München wies die Klage als offensichtlich unbegründet ab. Der Vater hat nur eingeschränkten, sogenannten subsidiären Schutz. Für diese Gruppe ist der Familiennachzug bis Juli 2027 ausgesetzt.\n\nDer UN-Kinderrechtsausschuss hatte Deutschland an Heiligabend aufgefordert, die Rückführung auszusetzen und die Familie zusammenzuführen. Pro Asyl sieht einen Bruch des Völkerrechts und verlangt die Rückkehr der beiden. Kritik kam auch von Abgeordneten der SPD, der Grünen und der Linken.",
+      "einordnung": "Der Fall wirft die Frage auf, wie weit Deutschland an vorläufige Bitten von UN-Ausschüssen gebunden ist.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-flughafen-transit-in-munchen-mutter-und-tochter-nach-wochen-am-flughafen-zuruck-in-syrien-16453258.html"
+        }
+      ]
+    },
+    {
+      "id": "iss-zweiter-einsatz",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 3,
+      "titel": "ISS: Zweiter Reparaturversuch heute Mittag",
+      "kurz": "Ab 13:30 Uhr sollen zwei Astronauten die defekte Kühlpumpe lösen, die am Donnerstag klemmte.",
+      "text": "Die NASA hat den zweiten Außeneinsatz zur Reparatur der Raumstation freigegeben. Anil Menon und der Kanadier Joshua Kutryk sollen heute um 13:30 Uhr deutscher Zeit aussteigen, einen Tag später als zunächst geplant. An Heiligabend hatte eine klemmende Halterung an den Kühlleitungen die Arbeit gestoppt.\n\nZuerst wollen sie die letzten zwei von vier Leitungen der defekten Pumpe trennen. Reicht die Zeit, bauen sie danach die Ersatzpumpe ein, die schon an Bord ist. Sonst folgt ein dritter Einsatz.\n\nEiner der beiden äußeren Kühlkreisläufe steht seit dem 21. Dezember still. Der andere arbeitet normal, und die Besatzung ist laut NASA sicher.",
+      "quellen": [
+        {
+          "name": "NASA (englisch)",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
+        }
+      ]
+    },
+    {
+      "id": "ebola-kongo-7000-tote",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Ebola im Kongo: Mehr als 7000 Tote",
+      "kurz": "Inzwischen stirbt mehr als die Hälfte der Infizierten, ein zugelassener Impfstoff fehlt.",
+      "text": "Der Ebola-Ausbruch in der Demokratischen Republik Kongo hat die Marke von 7000 Toten überschritten. Das Gesundheitsministerium meldete am Samstag 7021 Todesfälle bei 13.946 bestätigten Infektionen. Seit Dezember liegt der Anteil der Verstorbenen über 50 Prozent.\n\nAuslöser ist das seltene Bundibugyo-Virus, gegen das es weder einen zugelassenen Impfstoff noch eine zugelassene Behandlung gibt. Die meisten neuen Fälle kommen inzwischen aus der Provinz Nord-Kivu. Mehr als 60 Prozent der Todesfälle ereignen sich laut der Afrikanischen Gesundheitsbehörde außerhalb von Behandlungszentren. Kämpfe und Angriffe auf Helfer erschweren die Eindämmung.\n\nFür die Bevölkerung in der EU schätzt die Seuchenbehörde ECDC das Risiko als sehr gering ein. Kenia gilt seit dem 23. Dezember wieder als frei von Ebola.",
+      "einordnung": "Nur die Epidemie in Westafrika von 2014 bis 2016 war größer, damals starben mehr als 11.000 Menschen.",
+      "quellen": [
+        {
+          "name": "Al Jazeera (englisch)",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+        },
+        {
+          "name": "ECDC (englisch)",
+          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "ki-erfundene-quellen",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "KI schleust erfundene Quellen in Studien ein",
+      "kurz": "Für 2025 schätzt ein Team in Nature rund 128.000 Verweise auf Arbeiten, die es nicht gibt.",
+      "text": "In wissenschaftlichen Arbeiten häufen sich Verweise auf Studien, die nie erschienen sind. Ein Team um Yian Yin von der Cornell University schätzt ihre Zahl allein für 2025 auf 128.193. Es prüfte 111 Millionen Quellenangaben aus 2,5 Millionen Arbeiten in vier großen Datenbanken. Die Studie erschien am 23. Dezember in Nature.\n\nBis Ende 2022 waren nicht auffindbare Quellen selten und ihr Anteil stabil. Mit der Verbreitung von Sprachmodellen wie ChatGPT stieg er, am stärksten ab Mitte 2024. Meist enthalten die betroffenen Arbeiten nur ein oder zwei falsche Angaben. Die erfundenen Verweise nennen besonders oft bereits bekannte, meist männliche Forschende.\n\nEin einzelner falscher Verweis kann auch ein menschlicher Fehler sein. Deshalb rechnet das Team mit dem Anstieg gegenüber der Zeit vor den Sprachmodellen.",
+      "einordnung": "Forschung baut auf überprüfbaren Quellen auf, erfundene Verweise können sich in späteren Arbeiten weiterverbreiten.",
+      "quellen": [
+        {
+          "name": "EurekAlert (englisch)",
+          "url": "https://www.eurekalert.org/news-releases/1156524"
+        },
+        {
+          "name": "Nature (englisch)",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ]
+    },
+    {
+      "id": "riesenring-im-all",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Forschende melden riesigen Ring im All",
+      "kurz": "Die Struktur misst wohl gut drei Milliarden Lichtjahre, ganz gesichert ist sie noch nicht.",
+      "text": "Zwei Forschende aus Großbritannien berichten von einer der größten bekannten Strukturen im Weltall. Der ungefähr kreisförmige Ring hat einen Durchmesser von etwa einem Gigaparsec, das sind gut drei Milliarden Lichtjahre. Er umschließt den 2024 beschriebenen Big Ring und schließt an den Giant Arc von 2022 an.\n\nAlexia Lopez und Roger Clowes fanden ihn indirekt. Gaswolken mit Magnesium hinterlassen Spuren im Licht noch fernerer Quasare, rund 100 solcher Wolken zeichnen den Ring nach. Die Arbeit erscheint in den Monthly Notices of the Royal Astronomical Society.\n\nDas Standardmodell nimmt an, dass Materie auf sehr großen Skalen gleichmäßig verteilt ist. So große Gebilde passen schwer dazu, widerlegen die Annahme allein aber nicht. Das Team hat bisher nur einen Entfernungsbereich ausgewertet, ein Zufall ist nicht ganz ausgeschlossen.",
+      "quellen": [
+        {
+          "name": "404 Media (englisch)",
+          "url": "https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/"
+        },
+        {
+          "name": "arXiv, Fachartikel (englisch)",
+          "url": "https://arxiv.org/abs/2604.17534"
+        }
+      ]
+    },
+    {
+      "id": "waldelefanten-neandertaler",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Woher die Jagdbeute der Neandertaler kam",
+      "kurz": "Zähne aus Sachsen-Anhalt zeigen, dass Waldelefanten wohl bis zu 300 Kilometer weit zogen.",
+      "text": "Zähne von Waldelefanten verraten, wie weit die Beute der Neandertaler vor rund 125.000 Jahren umherzog. Ein Team um Elena Armaroli von der Universität Modena und Reggio Emilia untersuchte vier Backenzähne aus Neumark-Nord bei Halle. Zwei Bullen könnten demnach aus bis zu 300 Kilometern Entfernung an den damaligen See gekommen sein.\n\nDie Herkunft lesen die Forschenden am Strontium im Zahnschmelz ab, das je nach Gestein der Umgebung anders zusammengesetzt ist. Über ein Eiweiß im Schmelz bestimmten sie bei dieser Art erstmals das Geschlecht: drei Bullen und wahrscheinlich eine Kuh. Neandertaler könnten die Wege der einzeln ziehenden Bullen gekannt und genutzt haben.\n\nVier Zähne sind eine kleine Stichprobe, und die genaue Route ist nicht belegt. Eine Erbgutstudie soll klären, ob die Tiere aus verschiedenen Regionen stammten. Die Arbeit erschien in Science Advances.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/archaeologie/neandertaler-haben-waehrend-der-letzten-warmzeit-waldelefanten-gejagt/"
+        }
+      ]
+    }
+  ]
+}
