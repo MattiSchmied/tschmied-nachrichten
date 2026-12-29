@@ -1,0 +1,204 @@
+{
+  "format": 1,
+  "datum": "2026-12-29",
+  "erstellt": "2026-12-29T06:34:55+01:00",
+  "ueberblick": "Die USA haben Ziele in Havanna bombardiert, Kuba bricht die Beziehungen ab, und heute berät der UN-Sicherheitsrat. Die Bundesregierung zweifelt an der Rechtsgrundlage. Kurz vor dem Start des digitalen Ausweises d-you zeigt ein Forscher Lücken, und Putin räumt die Rakete über Finnland ein.",
+  "punkte": [
+    {
+      "id": "usa-greifen-kuba-an",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "USA greifen Kuba an, Havanna bricht mit Washington",
+      "kurz": "Kampfjets trafen Ziele im Hafen der Hauptstadt, heute berät der UN-Sicherheitsrat.",
+      "text": "Die USA haben in der Nacht zum Montag Ziele im Hafen von Havanna bombardiert. Laut Präsident Donald Trump trafen Kampfjets eine Militäranlage und eine Marinewerft. Er begründet den Angriff mit einem kubanischen Programm für Drohnen und Raketen, das die USA bedrohe. Belege legte er nicht vor. Kubas Präsident Miguel Díaz-Canel bestreitet, dass es solche Waffen gibt, und spricht von einem Verletzten.\n\nKuba bricht die diplomatischen Beziehungen ab, die erst seit 2015 wieder bestanden. Alle US-Diplomaten müssen das Land verlassen, Abschiebeflüge aus den USA nimmt Havanna nicht mehr an. Einen Gegenangriff schließt Díaz-Canel aus, das Recht auf Verteidigung behält er sich vor.\n\nTrump plant nach eigenen Worten keine weiteren Angriffe, droht bei Vergeltung aber mit einem viel größeren Schlag. Die EU fordert Deeskalation, nur die Slowakei trägt die Erklärung nicht mit. Russland und China beantragten eine Dringlichkeitssitzung des UN-Sicherheitsrats, sie soll heute um 16 Uhr deutscher Zeit beginnen.",
+      "einordnung": "Der Kongress hat den Einsatz nicht genehmigt, und ein Gegenschlag könnte den Konflikt schnell ausweiten.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html"
+        },
+        {
+          "name": "ZDFheute Liveblog",
+          "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
+        },
+        {
+          "name": "Handelsblatt / dpa",
+          "url": "https://www.handelsblatt.com/politik/international/angriff-auf-karibikstaat-kuba-bricht-diplomatische-beziehungen-zu-den-usa-ab/100280556.html"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595164/kuba-bricht-beziehungen-zu-usa-ab-diplomaten-muessen-ausreisen.html"
+        }
+      ]
+    },
+    {
+      "id": "bundesregierung-kuba-voelkerrecht",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Berlin zweifelt am Recht der USA zum Angriff",
+      "kurz": "Der Regierung fehlen Belege für den Schlag gegen Kuba, die SPD spricht von einem Rechtsbruch.",
+      "text": "Die Bundesregierung bezweifelt, dass der US-Angriff auf Kuba mit dem Völkerrecht vereinbar ist. Ihr lägen keine ausreichenden Erkenntnisse vor, die ein militärisches Eingreifen rechtfertigen, sagte Regierungssprecher Stefan Kornelius. Berlin erwartet, dass Washington seine Partner über die Gründe informiert, und ruft dazu auf, eine weitere Eskalation zu vermeiden. Eine ausdrückliche Verurteilung blieb aus.\n\nIn der Koalition gehen die Töne auseinander. Vizekanzler Lars Klingbeil (SPD) wirft Trump vor, das Völkerrecht zu missachten, der SPD-Außenpolitiker Adis Ahmetović nennt den Angriff einen klaren Bruch. Jürgen Hardt (CDU) hält die Sorge der USA vor kubanischen Kampfdrohnen für ernst zu nehmen und hofft, dass es bei einem Schlag bleibt.\n\nGrüne und Linke verlangen, dass die Regierung den Bruch des Völkerrechts klar benennt. Markus Frohnmaier (AfD) hält dagegen, moralische Kommentare ersetzten keine eigene Sicherheitsstrategie.",
+      "einordnung": "Die UN-Charta erlaubt Gewalt gegen andere Staaten nur in engen Ausnahmen, etwa zur Selbstverteidigung gegen einen bewaffneten Angriff.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/internationales/wie-reagiert-die-welt-bundesregierung-vermeidet-klare-kritik--russland-spricht-von-unprovozierter-aggression-16458034.html"
+        },
+        {
+          "name": "LTO",
+          "url": "https://www.lto.de/recht/nachrichten/n/usa-greifen-kuba-an-donald-trump-voelkerrecht"
+        }
+      ]
+    },
+    {
+      "id": "d-you-wallet-sicherheit",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Digitaler Ausweis d-you: Forscher zeigt Lücken",
+      "kurz": "Kurz vor dem Start am 2. Januar lassen sich im Test fremde Identitäten kapern.",
+      "text": "Am 2. Januar startet die digitale Brieftasche „d-you“ des Bundes. Auf dem Kongress des Chaos Computer Clubs hat der Sicherheitsforscher Martin Tschirsich nun gezeigt, wie sich damit Identitäten stehlen lassen. Eine gefälschte App bringt Menschen dazu, ihren Personalausweis ans Handy zu halten und die PIN einzugeben. Im Hintergrund landet die digitale Identität auf dem Gerät der Angreifer, die damit etwa Kredite beantragen könnten.\n\nDie Versuche liefen in einer Testumgebung. Ob sie im echten Betrieb genauso gelingen, ist nicht bestätigt. Der Hersteller Common Codes verweist auf zusätzlichen Schutz in der fertigen App. Das Digitalministerium will die Erkenntnisse in die laufende Prüfung aufnehmen und rät, die App nur aus offiziellen Stores zu laden.\n\nDas Bundesamt für Sicherheit in der Informationstechnik hat keine Einwände gegen den Start, knüpft ihn aber an Auflagen. Zugelassen ist vorerst nur das mittlere Vertrauensniveau, für das hohe sind Nachbesserungen nötig.",
+      "einordnung": "Wer den Ausweis nur in bekannten Apps nutzt und die PIN nie auf Aufforderung Fremder eingibt, senkt das Risiko.",
+      "quellen": [
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html"
+        },
+        {
+          "name": "netzpolitik.org",
+          "url": "https://netzpolitik.org/2026/sicherheitsforscher-warnt-kriminelle-koennen-digitale-brieftasche-d-you-kapern/"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/d-you-it-experten-stehlen-digitale-identitaeten-ueber-bundes-wallet/100272069.html"
+        }
+      ]
+    },
+    {
+      "id": "tankrabatt-ende-preisdeckel",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Tankrabatt endet, Preisdeckel ab 6. Januar",
+      "kurz": "Zum Jahreswechsel fällt auch die 12-Uhr-Regel weg, der Sprit dürfte teurer werden.",
+      "text": "Mit dem Jahreswechsel ändern sich die Regeln an den Tankstellen. Der Tankrabatt, der die Steuer um knapp 17 Cent je Liter senkte, läuft Ende Dezember aus. Auch die Vorgabe, Preise nur einmal täglich um 12 Uhr zu erhöhen, entfällt. Ab dem 6. Januar gilt dafür ein bundesweiter Höchstpreis, dem der Bundesrat am 18. Dezember zugestimmt hat.\n\nDer Deckel wird täglich aus den Großhandelspreisen der letzten sieben Tage, einer festen Marge und der Mehrwertsteuer berechnet. Er ist zunächst auf vier Monate befristet und kann bis höchstens Ende 2027 verlängert werden.\n\nDer Verband der freien Tankstellen rechnet nach heutiger Marktlage mit Obergrenzen von 2,16 Euro für Super E5, 2,10 Euro für E10 und 2,38 Euro für Diesel. Er warnt vor Engpässen im Südwesten, wenn die Raffinerie in Karlsruhe ab Mitte Februar für Reparaturen stillsteht. Das Institut RWI erwartet durch den Deckel nur 10 bis 15 Euro Entlastung im Jahr.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/kraftstoff-benzinpreisdeckel-koennte-bei-bis-zu-238-euro-liegen/100280544.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/tankstellen-spritpreisdeckel-kommt-bundesrat-gibt-gruenes-licht/100278895.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
+        }
+      ]
+    },
+    {
+      "id": "putin-stubb-rakete-finnland",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Putin räumt Rakete über Finnland ein",
+      "kurz": "Im Telefonat mit Präsident Stubb nennt er einen technischen Defekt als Grund.",
+      "text": "Der russische Präsident Wladimir Putin hat eingeräumt, dass vergangene Woche eine russische Rakete in den finnischen Luftraum geflogen ist. In einem Telefonat mit Finnlands Präsident Alexander Stubb am Montag nannte er einen technischen Defekt als Ursache. Das teilte das Präsidialamt in Helsinki mit. Laut Stubb dauerte das Gespräch etwa 45 Minuten, und Putin entschuldigte sich.\n\nFinnische Kampfjets hatten den Marschflugkörper vom Typ Ch-101 am 23. Dezember abgeschossen. Putin bestätigte, dass er einen Sprengkopf trug, und kündigte eine Untersuchung an. Stubb verlangt volle Aufklärung und betont, so etwas dürfe sich nie wiederholen.",
+      "einordnung": "Mit dem Eingeständnis sinkt die Gefahr, dass der Vorfall zwischen Russland und der NATO weiter eskaliert.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/technischer-defekt-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452249/"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+        }
+      ]
+    },
+    {
+      "id": "eiskern-co2-500-jahre",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Eiskern: CO₂ folgte der Wärme nach 500 Jahren",
+      "kurz": "Am Ende früherer Eiszeiten reagierten Ozeane und andere Speicher noch jahrhundertelang.",
+      "text": "Am Ende vergangener Eiszeiten erreichte das CO₂ in der Luft seinen Höchstwert meist erst rund 500 Jahre nach der Temperatur in der Antarktis. Das zeigen zwei Studien in Nature Communications, die das französische Forschungszentrum CNRS vorstellt. Der Abstand fand sich bei vier der letzten fünf großen Erwärmungen.\n\nDie Teams untersuchten Luftbläschen im Eiskern von Dome C, der 800.000 Jahre zurückreicht. Sie maßen das Verhältnis der Stickstoffisotope, das Temperatur und Schneefall zuverlässiger anzeigen soll als ältere Methoden.\n\nDie Forschenden erklären den Abstand damit, dass Ozeane und andere Kohlenstoffspeicher noch Jahrhunderte auf eine Erwärmung reagieren. Am menschlichen Anteil an der heutigen Erwärmung ändert das nichts, denn sie wird vom CO₂-Ausstoß angetrieben. Alle Daten stammen aus einem einzigen Bohrkern.",
+      "einordnung": "Der Befund deutet darauf hin, dass natürliche Speicher eine Erwärmung lange nachwirken lassen.",
+      "quellen": [
+        {
+          "name": "Phys.org / CNRS",
+          "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html"
+        }
+      ]
+    },
+    {
+      "id": "gehirn-navigation-karte",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Elf Hirnregionen helfen beim Navigieren",
+      "kurz": "Beim Fahren durch eine virtuelle Stadt fand ein Team viele bisher unbekannte Areale.",
+      "text": "Wer sich in einer Stadt zurechtfindet, nutzt ein Netz aus elf Regionen der Hirnrinde. Das berichtet ein Team um Tianjiao Zhang und Jack Gallant von der Universität Berkeley in Nature Neuroscience. Die meisten dieser Areale waren bisher unbekannt oder nur ungenau verortet.\n\nSechs Freiwillige steuerten im Hirnscanner ein Auto durch eine virtuelle Stadt, jeweils sechs bis sieben Stunden lang. Ein Modell prüfte dabei 38 Annahmen zur Navigation gleichzeitig. Fünf der Regionen liegen im Stirnhirn, das stärker beteiligt war als erwartet. Bei Begegnungen mit anderen Autos wurden auch Areale für soziales Denken aktiv.\n\nDie Gruppe ist klein, und Zhang nahm selbst teil. Ob sich mit dem Modell etwa Alzheimer früher erkennen lässt, ist bisher nur eine Idee.",
+      "einordnung": "Navigation gehört offenbar nicht zu einem einzelnen Zentrum, sondern verteilt sich über große Teile des Gehirns.",
+      "quellen": [
+        {
+          "name": "EurekAlert / UC Berkeley",
+          "url": "https://www.eurekalert.org/news-releases/1157409"
+        }
+      ]
+    },
+    {
+      "id": "darmbakterien-dna-tagebuch",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Darmbakterien führen Tagebuch in ihrer DNA",
+      "kurz": "Bei Mäusen verrät der Kot damit, was sich im Darm nacheinander abgespielt hat.",
+      "text": "Forschende haben Darmbakterien so verändert, dass sie Ereignisse in ihrem eigenen Erbgut festhalten. Das Team um Sung Sun Yim vom Institut KAIST in Südkorea und Harris Wang von der Columbia University nutzt dafür das Abwehrsystem CRISPR. Es fügt neue DNA-Stücke der Reihe nach ein, sodass sich die Abfolge später ablesen lässt.\n\nVerbesserte Eiweiße zeichnen etwa fünfmal so viele Stücke auf wie die ursprünglichen. Der Anteil der Bakterien, die etwas speichern, stieg von 12 auf 62 Prozent. Bei Mäusen hinterließen Milchzucker, der Zucker Rhamnose und fettreiches Futter jeweils eigene Muster im Kot.\n\nAn Menschen ist das Verfahren nicht erprobt, vorher sind Prüfungen zur Sicherheit nötig. Die Studie erschien in Nature Chemical Biology.",
+      "einordnung": "Bisher zeigt eine Probe nur den Augenblick, künftig könnte sie auch den Verlauf im Darm verraten.",
+      "quellen": [
+        {
+          "name": "Phys.org / KAIST",
+          "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html"
+        }
+      ]
+    },
+    {
+      "id": "webb-rote-augen-galaxie",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Webb sieht zwei rote Punkte in früher Galaxie",
+      "kurz": "Dahinter könnten mittelgroße Schwarze Löcher stecken, ein Nachweis fehlt aber noch.",
+      "text": "In einer Galaxie aus der Zeit rund 700 Millionen Jahre nach dem Urknall hat ein Team zwei schwache rote Punkte entdeckt. Sie liegen nur etwa 490 Lichtjahre auseinander und tragen den Spitznamen „Red Eyes“. Hiroto Yanagisawa von der Universität Tokio und Kollegen beschreiben sie im Astrophysical Journal.\n\nSichtbar wurden sie auf Bildern des James-Webb-Teleskops, weil ein Galaxienhaufen im Vordergrund das Licht wie eine Lupe verstärkt. Das rote Licht passt zu warmem Gas um Schwarze Löcher. Unter bestimmten Annahmen hätten sie etwa 155.000 und 372.000 Sonnenmassen.\n\nDiese Werte sind unsicher, denn es gibt bisher nur Helligkeitsmessungen und keine Spektren. Weitere Beobachtungen sollen die Deutung prüfen.",
+      "einordnung": "Solche Objekte könnten zeigen, wie die riesigen Schwarzen Löcher in den Zentren der Galaxien entstanden.",
+      "quellen": [
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html"
+        }
+      ]
+    },
+    {
+      "id": "china-rekord-99-starts",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 2,
+      "titel": "China beendet 2026 mit 99 Raketenstarts",
+      "kurz": "Das ist ein nationaler Rekord, das eigene Ziel von 100 Starts wurde knapp verfehlt.",
+      "text": "China hat 2026 so viele Raketen in Richtung Umlaufbahn gestartet wie nie zuvor. Das Fachportal SpaceNews zählt 99 Startversuche, einen weniger als das angepeilte Ziel von mindestens 100.\n\nZum Abschluss gab es seit Heiligabend drei Starts in kurzer Folge. Zwei Raketen vom Typ Langer Marsch brachten neun Aufklärungssatelliten der Reihe Yaogan ins All. Eine Jielong-3 hob von einem Schiff vor der Provinz Shandong ab und trug zwölf Satelliten für den Autohersteller Geely.",
+      "quellen": [
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts/"
+        },
+        {
+          "name": "SatNews",
+          "url": "https://satnews.com/2026/12/28/china-closes-2026-with-record-99-orbital-launch-attempts/"
+        }
+      ]
+    }
+  ]
+}
