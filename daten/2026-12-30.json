@@ -1,0 +1,191 @@
+{
+  "format": 1,
+  "datum": "2026-12-30",
+  "erstellt": "2026-12-30T06:34:00+01:00",
+  "ueberblick": "Der UN-Generalsekretär wirft den USA wegen des Angriffs auf Kuba einen Bruch des Völkerrechts vor, der Sicherheitsrat bleibt ohne Beschluss. In der Ukraine soll heute Abend eine zweitägige Waffenruhe beginnen. Ab Freitag zahlen gesetzlich Versicherte mehr zu, und auf der ISS läuft die Kühlung wieder.",
+  "punkte": [
+    {
+      "id": "un-rat-kuba-angriff",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "UN-Chef: US-Angriff auf Kuba brach Völkerrecht",
+      "kurz": "Die Sitzung des Sicherheitsrats blieb ohne Beschluss, die USA haben dort ein Vetorecht.",
+      "text": "UN-Generalsekretär António Guterres wirft den USA vor, mit dem Angriff auf Havanna das Völkerrecht verletzt zu haben. In der Dringlichkeitssitzung des Sicherheitsrats am Dienstag rief er beide Seiten auf, auf weitere militärische Schritte zu verzichten. Russland und China verurteilten den Angriff, Kolumbien stellte sich hinter die USA. Ein bindender Beschluss kam nicht zustande, denn Washington kann ihn mit seinem Veto verhindern.\n\nUS-Botschafter Mike Waltz verteidigte den Schlag mit einer Bedrohung durch kubanische Drohnen. Kubas Botschafter Ernesto Soberón Guzmán wies das zurück. Außenminister Marco Rubio sagte, die USA wollten keine Herrschaft über Kuba. Laut Präsident Donald Trump spricht Rubio mit Vertretern des Landes, Panama bietet sich als Ort für Gespräche an.\n\nIm US-Kongress verlangen 18 Senatoren bis zum 4. Januar schriftliche Antworten zur Rechtsgrundlage. Die Demokraten, die im Januar die Mehrheit in beiden Kammern übernehmen, wollen über ein Ende der Militäreinsätze abstimmen lassen.",
+      "einordnung": "Weil der Sicherheitsrat blockiert ist, liegt die wichtigste Kontrolle nun beim neuen US-Kongress.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452309/"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/internationales/huthis-der-karibik-verhindern-usa-und-kuba-liefern-sich-schlagabtausch-im-un-sicherheitsrat-16464753.html"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101589998/usa-news-i-rubio-nach-schlag-gegen-kuba-wir-wollen-keine-herrschaft-.html"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-waffenruhe-neujahr",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Ukraine: Waffenruhe soll heute Abend beginnen",
+      "kurz": "Sie gilt 48 Stunden, zugleich sollen je 700 Kriegsgefangene freikommen.",
+      "text": "In der Ukraine sollen die Waffen über Neujahr zwei Tage lang schweigen. Die Feuerpause beginnt heute um 22:01 Uhr deutscher Zeit und endet am Freitagabend. Vermittelt haben sie die USA. Eine weitere Pause ist vom 5. bis 7. Januar zum orthodoxen Weihnachtsfest geplant.\n\nHeute und morgen wollen beide Seiten außerdem je 700 Kriegsgefangene austauschen, laut Donald Trump in Belarus. Damit endet ein Austausch von insgesamt 3404 Gefangenen, der Mitte Dezember begann.\n\nDie erste Pause über Weihnachten hielt nur teilweise, Kiew und Moskau meldeten jeweils Tausende Verstöße der Gegenseite. In der Nacht zum Mittwoch griff Russland erneut mit Raketen und Drohnen an, mindestens ein Mensch starb. Präsident Wolodymyr Selenskyj hatte vor einem Großangriff kurz vor der Pause gewarnt. Kiew wünscht sich eine durchgehende Waffenruhe von mindestens zwei Wochen.",
+      "einordnung": "Die kurzen Pausen und der Austausch gehören zu den wenigen greifbaren Ergebnissen der Vermittlung durch die USA.",
+      "quellen": [
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452355/"
+        },
+        {
+          "name": "ORF, Gefangenenaustausch",
+          "url": "https://orf.at/stories/3452318/"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94109"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://tagesspiegel.de/internationales/liveblog/mit-bis-zu-70-raketen-selenskyj-warnt-erneut-vor-russischem-grossangriff-16206302.html"
+        }
+      ]
+    },
+    {
+      "id": "kassenreform-zuzahlungen-2027",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Kassenreform: Zuzahlungen steigen ab Freitag",
+      "kurz": "Für Medikamente sind künftig 7,50 bis 15 Euro fällig, Ärzte erwarten weniger Termine.",
+      "text": "Am 1. Januar greifen zentrale Teile des Sparpakets für die gesetzliche Krankenversicherung. Die Zuzahlung für Medikamente beträgt weiter zehn Prozent des Preises, mindestens aber 7,50 statt 5 Euro und höchstens 15 statt 10 Euro. Im Krankenhaus sind 15 statt 10 Euro pro Tag fällig, begrenzt auf 28 Tage im Jahr. Beim Zahnersatz sinkt der Zuschuss für die Regelversorgung von 60 auf 50 Prozent.\n\nDie Belastungsgrenze bleibt. Wer im Jahr mehr als zwei Prozent des Bruttoeinkommens zuzahlt, kann sich befreien lassen, bei schwer chronisch Kranken gilt ein Prozent. Mit dem Paket will die Koalition die Beiträge stabil halten.\n\nGespart wird auch bei Praxen, Kliniken und Pharmafirmen. Der Chef der Kassenärztlichen Bundesvereinigung, Andreas Gassen, erwartet deshalb, dass einzelne Praxen weniger Termine anbieten. Die SPD-Fraktion will gesetzlich verbieten, dass Privatpatienten bei Terminen bevorzugt werden.",
+      "einordnung": "Die Änderungen treffen fast alle gesetzlich Versicherten direkt.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/kassenaerzte-gassen-2027-facharzt-termine-100.html"
+        },
+        {
+          "name": "aponet.de",
+          "url": "https://www.aponet.de/artikel/medikamente-werden-2027-teurer-zuzahlung-steigt-um-50-prozent-34196"
+        },
+        {
+          "name": "IKK gesund plus",
+          "url": "https://www.ikk-gesundplus.de/leistungen/leistungen-im-ueberblick/beitragsstabilisierungsgesetz/"
+        },
+        {
+          "name": "echo24",
+          "url": "https://www.echo24.de/leben/verbraucher/krankenkassen-zuzahlungen-greifen-2027-mehrkosten-im-ueberblick-zr-94656289.html"
+        }
+      ]
+    },
+    {
+      "id": "umsatzsteuer-forschung-2027",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Umsatzsteuer trifft ab Januar auch die Forschung",
+      "kurz": "Der Bund sieht keinen Weg mehr, die EU-Regel für Kooperationen abzuwenden.",
+      "text": "Wenn Universitäten und Forschungsinstitute zusammenarbeiten, kann dafür ab dem 1. Januar Umsatzsteuer anfallen. Das Finanz- und das Forschungsministerium erklärten am Dienstag, dass sie die Vorgabe der EU nicht mehr abwenden können. Betroffen sind auch Kirchen und öffentlich-rechtliche Sender.\n\nDeutschland hatte eine Übergangsfrist von zehn Jahren und hat sie laut den Ministerien voll ausgeschöpft. Eine Ausnahme nur für die Wissenschaft lässt das europäische Recht demnach nicht zu. Die Bundesregierung wirbt in Brüssel dafür, sie mit dem geplanten Europäischen Forschungsgesetz zu schaffen.\n\nAus der Forschung kommt Kritik. Ulrike Freitag, Direktorin des Leibniz-Zentrums Moderner Orient in Berlin, warnt vor hohen Kosten und viel Bürokratie. Ihr Institut verliere dadurch eine von elf Stellen für Forschende, und jede Kooperation müsse nun aufwendig geprüft werden.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/umsatzsteuer-bund-kann-steuer-auf-forschungskooperationen-nicht-mehr-abwenden/100280875.html"
+        },
+        {
+          "name": "WirtschaftsWoche",
+          "url": "https://www.wiwo.de/politik/deutschland/regierung-will-eu-regeln-zur-umsatzsteuerpflicht-in-wissenschaft-umsetzen/100280893.html"
+        }
+      ]
+    },
+    {
+      "id": "cleverreach-datenleck-politik",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Datenleck trifft Ministerium und Fraktionen",
+      "kurz": "Angreifer drangen beim Newsletter-Dienst Cleverreach ein, Betroffene sollen auf Phishing achten.",
+      "text": "Ein Hackerangriff auf den Newsletter-Dienst Cleverreach aus Niedersachsen trifft auch die Bundespolitik. Wie nun bekannt wurde, zählt das Bundesumweltministerium zu den Betroffenen. Genannt werden außerdem die Bundestagsfraktionen von Union und AfD, die Landtagsfraktion der Grünen in Nordrhein-Westfalen und die GLS Bank.\n\nDie Angreifer nutzten in der Nacht des 22. Dezember eine bis dahin unbekannte Sicherheitslücke. Das Unternehmen stoppte sie nach eigenen Angaben nach etwa 50 Minuten. Abgeflossen sein können Namen von Nutzerkonten, Adressen, Telefonnummern und verschlüsselte Passwörter.\n\nEin politisches Motiv erkennt Cleverreach nicht. Das Landeskriminalamt Niedersachsen und die Datenschutzbehörde sind eingeschaltet. Wie viele Menschen betroffen sind, ist offen. Die AfD-Fraktion warnt die Empfänger ihrer Newsletter vor gezielten Betrugsmails.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/hackerangriff-cyberangriff-trifft-auch-bundesumweltministerium/100280912.html"
+        },
+        {
+          "name": "heise online",
+          "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html"
+        }
+      ]
+    },
+    {
+      "id": "iss-kuehlung-laeuft-wieder",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 3,
+      "titel": "ISS: Die Kühlung läuft wieder",
+      "kurz": "Nach dem dritten Außeneinsatz arbeitet der ausgefallene Kreislauf normal.",
+      "text": "Die Raumstation ISS hat wieder zwei funktionierende Kühlkreisläufe. Anil Menon und der Kanadier Joshua Kutryk schlossen am Dienstag vier Leitungen an die neue Pumpe an. Danach setzten die Teams am Boden das System unter Druck und fuhren die Pumpe schrittweise hoch. Laut NASA arbeitet der Kreislauf normal.\n\nDer Einsatz dauerte sechs Stunden und 27 Minuten und war der dritte seit Heiligabend. Der Kreislauf war am 21. Dezember ausgefallen. Die Station kam mit dem zweiten aus, hatte aber keine Reserve mehr. Ein weiterer Ausfall hätte im schlimmsten Fall die Rückkehr der Besatzung erzwingen können.\n\nIn den nächsten Tagen werden die abgeschalteten Geräte und Experimente wieder in Betrieb genommen.",
+      "quellen": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
+        }
+      ]
+    },
+    {
+      "id": "flugzeuge-schwefel-stratosphaere",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Flugzeuge reichern Schwefel in großer Höhe an",
+      "kurz": "Im Norden liegt der Wert in Reiseflughöhe teils mehr als fünfmal so hoch wie üblich.",
+      "text": "Der Flugverkehr hinterlässt in der unteren Stratosphäre der Nordhalbkugel eine deutliche Schicht aus Schwefeldioxid. Das zeigt ein Team um Andrew Rollins von der US-Behörde NOAA im Fachblatt PNAS. Es wertete 205 Höhenprofile aus sieben Messkampagnen zwischen 2015 und 2025 aus.\n\nIn 9 bis 13 Kilometern Höhe stieg der Wert teils auf mehr als 30 Moleküle pro Billion, üblich sind dort weniger als 5. Auf der Südhalbkugel, wo viel weniger geflogen wird, fehlt eine solche Schicht. Wo viel Schwefeldioxid war, fanden sich auch mehr frisch gebildete Partikel und mehr Teilchen, die Sonnenlicht streuen.\n\nNach der Rechnung des Teams bringen Flugzeuge jährlich rund 40.000 bis 90.000 Tonnen Schwefel in diese Schicht. Alle Quellen außer Vulkanen kommen auf 100.000 bis 110.000 Tonnen. Der Schwefelgehalt des Kerosins ist aber nur lückenhaft bekannt. Was das für Klima und Ozonschicht bedeutet, ist noch offen.",
+      "einordnung": "Viele Modelle unterschätzen diesen Beitrag des Luftverkehrs bisher möglicherweise.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/geowissen/schwefeldioxid-von-flugzeugen-reichert-sich-in-der-stratosphaere-an/"
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html"
+        }
+      ]
+    },
+    {
+      "id": "mrna-krebsimpfung-ohne-dna",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "mRNA für Krebsimpfungen in einer Woche",
+      "kurz": "Ein chemisches Verfahren kommt ohne DNA-Vorlage aus, bei Mäusen wuchsen Tumore langsamer.",
+      "text": "Ein Team der Universität Nagoya in Japan stellt mRNA rein chemisch her, ohne die übliche Vorlage aus DNA. Herstellung und Reinigung dauern damit eine Woche, der gängige Weg kann mehr als einen Monat brauchen. Das könnte Impfstoffe beschleunigen, die auf den Tumor einzelner Kranker zugeschnitten sind.\n\nDie Gruppe um Hiroshi Abe und Yasuaki Kimura kann auf diese Weise chemische Veränderungen an genau festgelegten Stellen einbauen. In Zellen entstand bis zu etwa 160-mal so viel Eiweiß wie mit einer verbreiteten herkömmlichen mRNA. Bei Mäusen mit Darmkrebs waren die Tumore nach 14 Tagen etwa halb so groß wie ohne Impfung.\n\nBisher gelingen nur kurze Stränge von wenigen Dutzend Bausteinen, viel kürzer als in den Corona-Impfstoffen. Erprobt ist das Verfahren nur an Zellen und Mäusen. Die Studie erschien im Journal of the American Chemical Society.",
+      "quellen": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html"
+        }
+      ]
+    },
+    {
+      "id": "rsv-impfung-schutz-laesst-nach",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "RSV-Impfung schützt Ältere über ein Jahr",
+      "kurz": "Der Schutz vor einer Klinikeinweisung sinkt mit der Zeit, von 81 auf etwa 42 Prozent.",
+      "text": "Die Impfung gegen das Atemwegsvirus RSV schützt Menschen ab 60 Jahren auch nach mehr als einem Jahr noch, aber schwächer. Das berichtet ein Team um Morgan Najdowski von der US-Gesundheitsbehörde CDC in den Annals of Internal Medicine. Es wertete rund 102.000 Besuche in Notaufnahmen und 84.000 Klinikaufenthalte aus zwei Wintern aus.\n\nÜber beide Winter senkte die Impfung das Risiko einer Einweisung wegen RSV um 61 Prozent, das eines kritischen Verlaufs um 70 Prozent. Im zweiten Winter lag der Schutz vor einer Einweisung bei 81 Prozent, wenn die Impfung im Mittel 84 Tage zurücklag. Nach im Mittel 437 Tagen waren es noch 42 Prozent.\n\nDie Zahlen stammen aus Patientenakten, nicht aus einem Versuch mit zufällig verteilten Gruppen. Sie sind daher Schätzungen.",
+      "einordnung": "Solche Daten helfen bei der Frage, ob und wann eine Auffrischung sinnvoll ist.",
+      "quellen": [
+        {
+          "name": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html"
+        }
+      ]
+    }
+  ]
+}
