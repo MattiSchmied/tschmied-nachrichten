@@ -1,0 +1,192 @@
+{
+  "format": 1,
+  "datum": "2026-12-31",
+  "erstellt": "2026-12-31T06:32:27+01:00",
+  "ueberblick": "In der Ukraine gilt seit gestern Abend eine zweitägige Waffenruhe. Donald Trump berät über neue Angriffe auf den Iran. Das Bundesverfassungsgericht stärkt den Rechtsschutz im Asylverfahren am Flughafen, und die Bundesanwaltschaft vermutet Russland hinter einem Anschlagsplan in Südbaden.",
+  "punkte": [
+    {
+      "id": "ukraine-waffenruhe-in-kraft",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "Ukraine: Waffenruhe über Neujahr läuft",
+      "kurz": "Seit gestern Abend sollen die Waffen 48 Stunden schweigen, 700 Gefangene kamen bereits frei.",
+      "text": "In der Ukraine gilt seit Mittwochabend um 22:01 Uhr deutscher Zeit eine Waffenruhe. Sie soll 48 Stunden dauern und am Freitagabend enden. Laut dem Generalstab in Kiew umfasst sie alle Waffenarten, das gesamte ukrainische Gebiet und das Schwarze Meer. In den ersten Stunden wurden zunächst keine Luftangriffe gemeldet.\n\nAm Mittwoch ließen beide Seiten je 350 Kriegsgefangene frei, heute sollen noch einmal je 350 folgen. Bis kurz vor Beginn der Pause gab es schwere Angriffe. Russland traf vor allem die Versorgung mit Strom, Wärme und Wasser. In der russischen Stadt Lgow starben laut den dortigen Behörden mindestens 18 Menschen durch einen ukrainischen Angriff.\n\nUS-Präsident Donald Trump telefonierte mit Wladimir Putin und sagte danach, er habe das Gefühl, Putin wolle Frieden. Präsident Wolodymyr Selenskyj wirft Putin dagegen vor, kein Ende des Krieges zu wollen. Der Kreml stellt für Januar neue Gespräche in Abu Dhabi in Aussicht.",
+      "einordnung": "Hält die Pause besser als die erste zu Weihnachten, könnte das den Gesprächen im Januar helfen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html"
+        },
+        {
+          "name": "ZDFheute zum Telefonat",
+          "url": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452433/"
+        }
+      ]
+    },
+    {
+      "id": "iran-usa-neue-angriffe",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Trump berät über neue Angriffe auf Iran",
+      "kurz": "Laut US-Berichten sollen Schläge Teheran zurück an den Verhandlungstisch bringen, entschieden ist nichts.",
+      "text": "US-Präsident Donald Trump erwägt laut der New York Times und dem Portal Axios neue Militärschläge gegen den Iran. Am Mittwoch beriet er darüber in Mar-a-Lago mit seinem Sicherheitsteam. Eine Entscheidung ist nach Angaben aus der Regierung nicht gefallen.\n\nAls Gründe gelten die stockenden Verhandlungen und iranische Angriffe in der Straße von Hormus. Größere Kämpfe ruhen in dem rund zehn Monate alten Konflikt seit Monaten. Die Schläge sollen den Iran demnach zu neuen Gesprächen bewegen.\n\nTrumps Umfeld ist den Berichten zufolge uneins. Vizepräsident JD Vance soll Vorbehalte haben, Finanzminister Scott Bessent warnt vor steigenden Energiepreisen. Trump hat neue Angriffe in diesem Jahr schon mehrmals erwogen und dann verworfen.",
+      "einordnung": "Ein Angriff käme nur Tage nach dem Schlag gegen Kuba und könnte die Schifffahrt im Golf weiter gefährden.",
+      "quellen": [
+        {
+          "name": "Investing.com",
+          "url": "https://de.investing.com/news/economy-news/bericht-trump-erwagt-neue-angriffe-auf-den-iran--eskalationsgefahr-an-der-strase-von-hormus-3825371"
+        },
+        {
+          "name": "Blick",
+          "url": "https://www.blick.ch/ausland/trump-denkt-ernsthaft-ueber-neue-iran-schlaege-nach/y4xkzh7"
+        },
+        {
+          "name": "Arab News (englisch)",
+          "url": "https://www.arabnews.com/middle-east/trump-mulling-new-attacks-on-iran-axios-and-nyt-3018352"
+        }
+      ]
+    },
+    {
+      "id": "karlsruhe-asyl-flughafen",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Karlsruhe stärkt Rechte im Flughafen-Asyl",
+      "kurz": "Gerichte müssen Eilanträge im neuen EU-Grenzverfahren selbst prüfen und genau begründen.",
+      "text": "Das Bundesverfassungsgericht hat zwei Frauen recht gegeben, die am Frankfurter Flughafen Asyl beantragt hatten. Das Verwaltungsgericht habe ihr Grundrecht auf wirksamen Rechtsschutz verletzt, heißt es in den am Mittwoch veröffentlichten Beschlüssen vom 21. Dezember. Es geht um das Grenzverfahren, das seit der europäischen Asylreform GEAS möglich ist.\n\nDie Frauen stammen nach eigenen Angaben aus Somalia und kamen im Sommer aus China an. Das Bundesamt für Migration und Flüchtlinge lehnte ihre Anträge als offensichtlich unbegründet ab. Das Verwaltungsgericht wies ihre Eilanträge zurück und verwies dabei teils nur allgemein auf die Gründe des Amtes.\n\nDas reicht laut Karlsruhe nicht. Wer vor dem Urteil abgeschoben werden soll, kann verlangen, dass ein Gericht selbst prüft und nachvollziehbar erklärt, warum es keine ernsten Zweifel an der Ablehnung hat. Das EU-Recht gebe hier nur Mindeststandards vor, deshalb gelte das Grundgesetz.\n\nDie Frauen durften im November einreisen, das Amt hob seine Bescheide auf. Ihre Anträge werden nun im normalen Verfahren geprüft.",
+      "einordnung": "Die Beschlüsse zeigen, welche Maßstäbe deutsche Gerichte im neuen Grenzverfahren einhalten müssen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html"
+        },
+        {
+          "name": "Bundesverfassungsgericht",
+          "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-085.html"
+        }
+      ]
+    },
+    {
+      "id": "anschlagsplan-drohnenfirma",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Anschlagsplan: Spur führt nach Russland",
+      "kurz": "Zwei Letten sollen einen Brand bei einem Hersteller von Drohnenteilen in Südbaden vorbereitet haben.",
+      "text": "Die Bundesanwaltschaft ermittelt wegen eines mutmaßlich geplanten Brandanschlags auf eine Firma in Südbaden. Sie hat den Fall wegen seiner besonderen Bedeutung von der Generalstaatsanwaltschaft Stuttgart übernommen. Als Auftraggeber vermutet sie staatliche russische Stellen, die über einen Mittelsmann gehandelt haben sollen.\n\nZwei Männer aus Lettland im Alter von 26 und 34 Jahren wurden am 20. Dezember nahe der Firma im Kreis Breisgau-Hochschwarzwald festgenommen. Sie sollen dort Rauchgranaten, Benzinkanister, Glasflaschen und Metallspäne versteckt haben. Der Verdacht lautet auf Vorbereitung einer terroristischen Straftat und Agententätigkeit zu Sabotagezwecken.\n\nDas Unternehmen fertigt Bauteile für Drohnen, die in Abfangsystemen der Bundeswehr, anderer Nato-Staaten und der Ukraine stecken. Das Auswärtige Amt will das Ergebnis der Ermittlungen abwarten und behält sich diplomatische Schritte vor. Die Vorwürfe sind bisher nicht vor Gericht geprüft.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html"
+        },
+        {
+          "name": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/anschlag-ruestungsfirma-drohnen-russland-2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "operationsplan-magdeburg",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Bericht: Bund holte Geheimplan aus Magdeburg",
+      "kurz": "Laut Spiegel wurde der Militärplan vor dem Start der AfD-Regierung gesichert, bestätigt ist das nicht.",
+      "text": "Das Verteidigungsministerium hat laut einem Bericht des Spiegel geheime Unterlagen der Bundeswehr aus Sachsen-Anhalt abziehen lassen. Es geht um den Operationsplan Deutschland, der beschreibt, wie das Land im Verteidigungsfall Truppen und Material bewegt. Der Militärische Abschirmdienst soll ihn im November in Magdeburg abgeholt haben, auf Anordnung von Minister Boris Pistorius (SPD).\n\nSeit dem 8. Dezember regiert dort die AfD mit Ministerpräsident Ulrich Siegmund. Das Ministerium befürchtete dem Bericht zufolge, dass Einzelheiten nach Russland gelangen könnten. Das Land ist wichtig für den Transport von Truppen an die Ostflanke der Nato.\n\nOffiziell bestätigt ist der Vorgang nicht. Das Verteidigungsministerium erklärte, es habe dazu nichts zu berichten. Staatskanzlei und Innenministerium in Magdeburg verwiesen an den Bund. Offen ist damit auch, wie Bund und Land bei der Verteidigungsplanung künftig zusammenarbeiten.",
+      "quellen": [
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/vor-machtubernahme-der-afd-pistorius-liess-offenbar-geheimen-militarplan-in-sachsen-anhalt-sichern-16468128.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452425/"
+        }
+      ]
+    },
+    {
+      "id": "alzheimer-bluttest",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Bluttest erkennt viele Alzheimer-Irrtümer",
+      "kurz": "Er wies in drei von vier Fällen den richtigen Weg, in denen Ärzte zunächst falsch lagen.",
+      "text": "Ein Bluttest kann Ärzten helfen, Alzheimer sicherer zu erkennen. Das zeigt eine Studie mit mehr als 3300 Menschen aus den USA, Schweden, Taiwan und Südkorea, die in JAMA Neurology erschienen ist. Der Test PrecivityAD2 misst Eiweiße im Blut, die mit den typischen Ablagerungen im Gehirn zusammenhängen.\n\nBei 1194 Personen verglich das Team den Test mit dem Urteil von Ärzten, die nur nach der klinischen Untersuchung entschieden. Sie lagen in rund 26 Prozent der Fälle falsch. Der Bluttest zeigte in etwa drei Vierteln dieser Fälle das richtige Ergebnis. In der Hauptgruppe erhielten 81 Prozent ein klares Ergebnis, davon waren positive zu 94 und negative zu 92 Prozent korrekt.\n\nDer Test ist nur für Menschen gedacht, die schon Probleme mit Gedächtnis oder Denken haben. Die meisten Teilnehmenden waren weiß, das schränkt die Aussage ein. Geleitet wurde die Studie von der Washington University in St. Louis, an der der Test auch entwickelt wurde.",
+      "quellen": [
+        {
+          "name": "ScienceDaily (englisch)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+        }
+      ]
+    },
+    {
+      "id": "tetraquarks-charm-familie",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "CERN: Familie aus vier Charm-Quarks",
+      "kurz": "Drei exotische Teilchen gehören offenbar zusammen, ihr innerer Aufbau ist noch offen.",
+      "text": "Am Forschungszentrum CERN hat das CMS-Team starke Belege für eine Familie exotischer Teilchen gefunden. Sie bestehen aus zwei Charm-Quarks und zwei Charm-Antiquarks. Gewöhnliche Teilchen wie das Proton enthalten dagegen drei Quarks. Die Ergebnisse stehen in Science Advances.\n\nDie drei Zustände heißen X(6600), X(6900) und X(7100). Das Team wertete fast viermal so viele Teilchenpaare aus wie in seiner Studie von 2024. Alle drei Signale übertreffen nun die Schwelle von fünf Standardabweichungen, ab der in der Physik eine Entdeckung gilt. Ihre Massen folgen einem regelmäßigen Muster, ähnlich wie angeregte Zustände eines Atoms.\n\nOffen ist, wie die Quarks angeordnet sind. Sie könnten eng verbundene Paare bilden oder wie zwei lose gekoppelte Teilchen aneinanderhängen. Dafür braucht es mehr Daten.",
+      "einordnung": "Solche Teilchen helfen zu verstehen, wie die starke Kernkraft Materie zusammenhält.",
+      "quellen": [
+        {
+          "name": "Phys.org (englisch)",
+          "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html"
+        }
+      ]
+    },
+    {
+      "id": "arktis-pflanzen-klima",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Klimawandel überholt Pflanzen der Arktis",
+      "kurz": "Geeignete Gebiete wandern laut Modellen schneller nach Norden, als sich 574 Arten ausbreiten können.",
+      "text": "Viele Pflanzen der Arktis können mit der Erwärmung wohl nicht Schritt halten. Das berichtet ein Team um Wei Wang von der Chinesischen Akademie der Wissenschaften in Current Biology. Es untersuchte 574 Arten von Samenpflanzen und rechnete vier Szenarien für den Ausstoß von Treibhausgasen durch.\n\nZwar entstehen weiter nördlich im Mittel mehr geeignete Flächen. Bei höchstem Ausstoß wären es in den 2090er-Jahren rund 800.000 Quadratkilometer je Art, davon könnten die Pflanzen aber weniger als 100.000 erreichen. Je nach Szenario schrumpft das Verbreitungsgebiet bei 10 bis 70 Prozent der Arten.\n\nDie Zahlen stammen aus Modellen und nicht aus Beobachtungen. Ein kleineres Gebiet bedeutet auch nicht, dass eine Art verschwindet. Ein geringerer Ausstoß gäbe den Pflanzen laut dem Team mehr Zeit.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/biowissen/klimawandel-kann-fuer-viele-pflanzen-der-arktis-zu-schnell-sein/"
+        },
+        {
+          "name": "Phys.org (englisch)",
+          "url": "https://phys.org/news/2026-12-arctic-rapid.html"
+        }
+      ]
+    },
+    {
+      "id": "abnehmspritze-augeninfarkt",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Abnehmspritzen: Wer ein Augenrisiko trägt",
+      "kurz": "Ein enger Sehnervenkopf geht mit einem viel höheren Risiko für den seltenen Augeninfarkt einher.",
+      "text": "Ein seltener Infarkt des Sehnervs trifft vor allem Menschen, bei denen der Sehnerv besonders eng ins Auge eintritt. Das zeigt eine Studie um Christian Robertson im Fachblatt Ophthalmology. Das Team wertete Akten von 2169 Erkrankten aus. Beim engsten Sehnervenkopf war die Chance einer Erkrankung 46-mal so hoch wie bei Menschen mit mehr Platz.\n\nWichtig ist das für Mittel gegen Diabetes und Übergewicht aus der Gruppe GLP-1. Die US-Behörde FDA warnt seit November vor einem möglichen Zusammenhang mit dem Augeninfarkt. In 126 ausgewerteten Studien gab es 6,4 Fälle je 100.000 Behandlungsjahre, in den Vergleichsgruppen 3,8.\n\nEin ursächlicher Zusammenhang ist nicht bewiesen. Einen engen Sehnervenkopf hat etwa jeder zehnte Mensch, die meisten erkranken nie. Der Augenarzt John Chen von der Mayo Clinic rät den meisten davon ab, die Mittel deshalb abzusetzen. Wer plötzlich und schmerzlos auf einem Auge schlechter sieht, sollte sofort zum Arzt.",
+      "quellen": [
+        {
+          "name": "Medical Xpress (englisch)",
+          "url": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html"
+        }
+      ]
+    },
+    {
+      "id": "artemis-3-tanktest",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 3,
+      "titel": "Artemis 3: Rakete steht für Tanktest bereit",
+      "kurz": "Am 6. Januar will die NASA neue Anschlüsse prüfen, die Lecks beim Wasserstoff verhindern sollen.",
+      "text": "Die NASA hat den Hauptteil der Rakete für die Mission Artemis 3 zur Startrampe in Florida gebracht. Die Kernstufe und die beiden Booster kamen am Montag nach rund zehn Stunden Fahrt an. Der Tanktest ist für den 6. Januar geplant, die Triebwerke zünden dabei nicht.\n\nGeprüft werden neu entwickelte Anschlüsse für flüssigen Wasserstoff. An dieser Stelle gab es bei Artemis 1 und 2 Lecks, die den Zeitplan um Wochen verschoben. Nach dem Test rollt die Rakete zurück in die Halle und wird fertig gebaut.\n\nArtemis 3 landet nicht auf dem Mond. Vier Astronauten, darunter der Europäer Luca Parmitano, sollen in der Erdumlaufbahn etwa 14 Tage lang das Andocken an Testversionen der Mondlander von SpaceX und Blue Origin üben. Der Start ist für 2027 vorgesehen, eine Mondlandung für 2028.",
+      "quellen": [
+        {
+          "name": "NASA (englisch)",
+          "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
+        },
+        {
+          "name": "The Next Web (englisch)",
+          "url": "https://thenextweb.com/news/artemis-iii-rocket-rollout-hydrogen-leak-test"
+        }
+      ]
+    }
+  ]
+}
