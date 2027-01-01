@@ -1,0 +1,194 @@
+{
+  "format": 1,
+  "datum": "2027-01-01",
+  "erstellt": "2027-01-01T06:33:14+01:00",
+  "ueberblick": "Zum Jahresbeginn gilt die Pflegereform mit höheren Beiträgen für Kinderlose. Ein Cyberangriff trifft einen Dienstleister vieler Landtage. Die Waffenruhe in der Ukraine ist brüchig, und die USA sperren Autos aus China aus und erhöhen den Zoll auf Autos aus Kanada.",
+  "punkte": [
+    {
+      "id": "pflegereform-in-kraft",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 5,
+      "titel": "Pflegereform gilt: Kinderlose zahlen mehr",
+      "kurz": "Der Zuschlag steigt auf 0,9 Prozent, für Pflegegrade 1 bis 3 liegen die Hürden höher.",
+      "text": "Seit heute gilt der größte Teil der Pflegereform. Das Gesetz wurde erst am 30. Dezember im Bundesgesetzblatt verkündet. Der Bundestag hatte es am 11. Dezember mit 305 zu 269 Stimmen beschlossen, der Bundesrat ließ es eine Woche später passieren.\n\nDer allgemeine Beitrag bleibt bei 3,6 Prozent. Der Zuschlag für Kinderlose ab 23 Jahren steigt aber von 0,6 auf 0,9 Prozent, bei 3500 Euro brutto sind das 10,50 Euro mehr im Monat. Außerdem werden Beiträge nun auf Einkommen bis 6375 Euro im Monat fällig, bisher lag die Grenze bei 5812,50 Euro.\n\nWer neu einen Pflegegrad beantragt, braucht für die Grade 1 bis 3 mehr Punkte, für Grad 1 zum Beispiel 15 statt 12,5. Bestehende Pflegegrade gehen allein dadurch nicht verloren. Das Pflegegeld bleibt 2027 gleich und steigt erst 2028 um 9 Euro im Monat. Ab 2028 kommt auch ein Zuschlag von 0,52 Prozent für Mitglieder hinzu, deren Partner beitragsfrei mitversichert ist, mit Ausnahmen etwa für Familien mit kleinen Kindern.",
+      "einordnung": "Die Reform betrifft fast alle Beitragszahler und alle, die ab jetzt einen Pflegegrad beantragen.",
+      "quellen": [
+        {
+          "name": "Optinvest",
+          "url": "https://www.optinvest.de/news/pflegereform-2027-kinderlose/"
+        },
+        {
+          "name": "Deutscher Pflegebeistand",
+          "url": "https://www.deutscherpflegebeistand.de/pflegereform-2027/"
+        },
+        {
+          "name": "Pflege-Dschungel",
+          "url": "https://pflege-dschungel.de/pnog-last-minute-gesetz-verkuendet/"
+        }
+      ]
+    },
+    {
+      "id": "cyberangriff-landtage",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Cyberangriff trifft Dienstleister der Landtage",
+      "kurz": "Brandenburg nahm Systeme vom Netz, die Firma Glomas beliefert elf von sechzehn Landtagen.",
+      "text": "Der Landtag in Brandenburg hat nach einem mutmaßlichen Cyberangriff Teile seiner Technik abgeschaltet. Betroffen sind die Dokumentation von Gesetzen und Anfragen, die Bibliothek und das Lobbyregister. Dringende Anträge nimmt das Parlament vorerst per E-Mail an.\n\nZiel war offenbar der Dienstleister Glomas. Er riet allen Kunden dringend, ihre Anwendungen vom Netz zu trennen. Laut Tagesspiegel liefert die Firma elf der sechzehn Landtage die zentrale Software für ihre Dokumentation. Möglicherweise ist auch das Berliner Abgeordnetenhaus betroffen.\n\nWer hinter dem Angriff steckt und ob Daten abgeflossen sind, ist bisher nicht bekannt. Erst vor wenigen Tagen war ein Angriff auf einen Newsletter-Dienst bekannt geworden, den auch das Bundesumweltministerium nutzt.",
+      "einordnung": "Der Fall zeigt, wie ein einziger Anbieter viele Parlamente zugleich verwundbar machen kann.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/potsdam/brandenburg/nach-silvester-cyberangriff-brandenburger-landtag-schaltet-teil-seiner-online-angebote-ab-16471259.html"
+        }
+      ]
+    },
+    {
+      "id": "bundeswehr-flaechen",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Bund behält 115 alte Militärflächen",
+      "kurz": "Die früheren Kasernen und Gelände bleiben für die Bundeswehr reserviert, Kommunen haben nun Klarheit.",
+      "text": "Das Verteidigungsministerium hat festgelegt, welche früheren Militärflächen es für die Bundeswehr zurückhält. 115 Liegenschaften kommen in eine strategische Reserve. Sie gehörten einst der Bundeswehr oder den Alliierten und sind noch im Besitz des Bundes.\n\nFür eine zivile Nutzung werden sie vorerst nicht freigegeben, auch wenn der militärische Zweck teils noch offen ist. Im Oktober 2025 hatte das Ministerium die Umwandlung solcher Flächen gestoppt. Viele Kommunen wussten seitdem nicht, ob sie dort wie geplant Wohnungen oder Gewerbe bauen können.\n\nMit der am Mittwoch bekannt gegebenen Auswahl haben Länder und Gemeinden nun Klarheit. Das Ministerium will sich weiter mit ihnen abstimmen.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/verteidigung-bundesregierung-reserviert-flaechen-fuer-militaerische-nutzung/100281097.html"
+        }
+      ]
+    },
+    {
+      "id": "ukraine-waffenruhe-verstoesse",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Ukraine: Waffenruhe brüchig, Austausch beendet",
+      "kurz": "Beide Seiten melden Hunderte Verstöße, in Charkiw starb ein Kind, heute Abend endet die Pause.",
+      "text": "Die Waffenruhe über Neujahr hält nur teilweise. Der Generalstab in Kiew zählte bis Donnerstagabend fast 4000 russische Verstöße, darunter 3142 Angriffe mit Drohnen. Drei Zivilisten seien getötet und elf verletzt worden. In Charkiw starb laut Bürgermeister Ihor Terechow ein Kind, als eine Drohne ein Auto traf. Moskau wirft der Ukraine 420 Verstöße vor. Unabhängig prüfen lassen sich die Angaben nicht.\n\nDer vereinbarte Austausch von Gefangenen ist dagegen abgeschlossen. Am Donnerstag kamen in Belarus noch einmal je 350 Menschen frei, im Dezember waren es insgesamt 1702 auf jeder Seite. Kiew spricht von einem weiteren Austausch mit je 500 Gefangenen im Januar, Russland hat das nicht bestätigt.\n\nDie Feuerpause soll heute um 22 Uhr enden. Eine weitere ist vom 5. bis 7. Januar vereinbart, zum orthodoxen Weihnachtsfest.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+        },
+        {
+          "name": "Vatican News",
+          "url": "https://www.vaticannews.va/de/welt/news/2026-12/ukraine-russland-waffenruhe-jahreswechsel-gefangenenaustausch.html"
+        }
+      ]
+    },
+    {
+      "id": "usa-autos-china-kanada",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 4,
+      "titel": "USA verbannen China-Autos, Zoll für Kanada steigt",
+      "kurz": "Das Verbot gilt bis mindestens 2042, für Autos aus Kanada werden 35 Prozent fällig.",
+      "text": "US-Präsident Donald Trump hat zwei weitreichende Schritte in der Handelspolitik unterzeichnet. Ein Gesetz verbietet für mindestens 15 Jahre, Autos mit Bezug zu China einzuführen, zu bauen oder zu verkaufen. Der Kongress hatte es Mitte Dezember mit Stimmen beider Parteien beschlossen. Bisher hielten vor allem hohe Zölle chinesische Wagen vom US-Markt fern. Peking protestierte scharf.\n\nAm Donnerstag hob Trump zudem den Zoll auf Autos und wichtige Teile aus Kanada von 25 auf 35 Prozent an, wirksam wird das binnen einer Woche nach der amtlichen Veröffentlichung. Bei Waren, die unter das Freihandelsabkommen USMCA fallen, zählt nur der Anteil, der nicht aus den USA stammt. Kanadas Premier Mark Carney nannte den Schritt ungerechtfertigt und drohte mit Gegenmaßnahmen.\n\nSeit heute gilt außerdem ein US-Zoll von 15 Prozent auf raffiniertes Kupfer. Der Preis in London stieg nach der Ankündigung zeitweise um bis zu 9 Prozent.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/us-handel-usa-verbieten-chinesische-autos-bis-2042/100281245.html"
+        },
+        {
+          "name": "ORF",
+          "url": "https://orf.at/stories/3452518/"
+        },
+        {
+          "name": "Al Jazeera (englisch)",
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+        },
+        {
+          "name": "Handelsblatt, Kupferzoll",
+          "url": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
+        }
+      ]
+    },
+    {
+      "id": "starcloud-88000-satelliten",
+      "bereich": "raumfahrt",
+      "wichtigkeit": 3,
+      "titel": "USA erlauben 88.000 Rechenzentren im All",
+      "kurz": "Die Firma Starcloud darf ihre Satelliten bis 2040 starten, Kritiker warnen vor den Folgen.",
+      "text": "Die US-Behörde FCC hat der Firma Starcloud ein Netz aus bis zu 88.000 Satelliten genehmigt. Sie sollen als Rechenzentren in 600 bis 850 Kilometern Höhe arbeiten. Zum Vergleich: Von Starlink sind derzeit rund 11.150 Satelliten in der Umlaufbahn.\n\nEs ist die zweite Genehmigung dieser Art, im November bekam SpaceX eine für bis zu eine Million Satelliten. Starcloud muss den ersten Satelliten bis Ende 2033 starten und das ganze Netz bis Ende 2040 aufbauen. Bisher hat die Firma einen Testsatelliten mit einem Nvidia-Chip im All, ein zweiter soll 2027 folgen.\n\nDie Organisationen Secure World Foundation und Dark Sky International äußerten Bedenken wegen des Umfangs und der möglichen Folgen. Ob das Vorhaben in dieser Größe je gebaut wird, ist offen.",
+      "quellen": [
+        {
+          "name": "Via Satellite (englisch)",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
+        },
+        {
+          "name": "SpaceNews (englisch)",
+          "url": "https://spacenews.com/fcc-approves-starclouds-orbital-data-center-constellation/"
+        }
+      ]
+    },
+    {
+      "id": "darmspiegelung-arzt-risiko",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Darmspiegelung: Auf den Arzt kommt es an",
+      "kurz": "Finden Ärzte häufiger Krebsvorstufen, erkranken ihre Patienten später seltener an Darmkrebs.",
+      "text": "Wie gründlich eine Darmspiegelung ist, hängt stark mit dem späteren Krebsrisiko zusammen. Das zeigt eine Studie mit 137.289 Menschen zwischen 50 und 75 Jahren aus Kalifornien, erschienen in den Annals of Internal Medicine. Das Team verglich Ärzte danach, bei wie vielen Patienten sie Adenome finden, also mögliche Vorstufen von Krebs.\n\nLag diese Quote bei mindestens 25 Prozent, erkrankten die Patienten später seltener. Bei Menschen ohne Befund waren es nach zehn Jahren 0,2 statt 0,4 Prozent. Der Vorteil zeigte sich auch bei Patienten, denen Adenome mit niedrigem oder mittlerem Risiko entfernt wurden. Bei hohem Risiko war der Unterschied statistisch nicht gesichert.\n\nDie Daten stammen aus einem einzigen Versorgungssystem. Die Studie zeigt einen Zusammenhang, beweist aber keine Ursache. Insgesamt blieb das Risiko in allen Gruppen niedrig.",
+      "quellen": [
+        {
+          "name": "Medical Xpress (englisch)",
+          "url": "https://medicalxpress.com/news/2026-12-patients-high-endoscopists-colorectal-cancer.html"
+        },
+        {
+          "name": "2 Minute Medicine (englisch)",
+          "url": "https://www.2minutemedicine.com/higher-endoscopist-adenoma-detection-rate-may-be-associated-with-lower-colorectal-cancer-incidence-across-colonoscopy-findings/"
+        }
+      ]
+    },
+    {
+      "id": "sonnenneutrinos-argon",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Neutrinos der Sonne verwandeln Argon in Kalium",
+      "kurz": "Ein Detektor für Dunkle Materie fand sechs passende Signale, erwartet war weniger als eine Störung.",
+      "text": "Teilchen aus der Sonne können ein Element in ein anderes verwandeln. Erste Belege dafür bei Argon hat das Team des Detektors DEAP-3600 in Kanada gefunden. Die Anlage liegt rund zwei Kilometer unter der Erde, enthält etwa 3,3 Tonnen flüssiges Argon und sucht eigentlich nach Dunkler Materie.\n\nFängt ein Argonkern ein Neutrino ein, entsteht Kalium, und ein Lichtblitz wird frei. In gut 800 Messtagen von 2016 bis 2020 fand das Team sechs solche Ereignisse. Durch Störungen wären im Mittel nur 0,48 zu erwarten gewesen. Das entspricht vier Standardabweichungen, für eine Entdeckung verlangt die Physik üblicherweise fünf.\n\nDie Reaktion war etwa 2,4-mal so häufig wie berechnet, die Unsicherheit ist aber groß. Vorgeschlagen wurde der Nachweis schon 1986. Künftig könnten solche Detektoren auch Neutrinos von explodierenden Sternen messen. Die Studie steht in den Physical Review Letters.",
+      "quellen": [
+        {
+          "name": "scinexx",
+          "url": "https://www.scinexx.de/news/physik/sonnenneutrinos-koennen-ein-element-in-ein-anderes-verwandeln/"
+        },
+        {
+          "name": "Phys.org (englisch)",
+          "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html"
+        }
+      ]
+    },
+    {
+      "id": "thaumatin-suesses-protein",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Warum ein Fruchtprotein extrem süß schmeckt",
+      "kurz": "Thaumatin passt nicht in die Tasche für Zucker und drückt den Sensor von außen zu.",
+      "text": "Forschende der Columbia University haben aufgeklärt, wie das Protein Thaumatin den Geschmack süß auslöst. Es stammt aus einer westafrikanischen Frucht und ist, auf das einzelne Molekül gerechnet, mehr als 100.000-mal so süß wie Haushaltszucker. Die Studie erschien am Donnerstag in Cell.\n\nZucker und Süßstoffe wie Aspartam schlüpfen in eine Tasche des Geschmackssensors, die sich dann wie eine Venusfliegenfalle schließt. Thaumatin ist mehr als 60-mal so groß wie ein Zuckermolekül und passt dort nicht hinein. Aufnahmen mit einem Elektronenmikroskop bei tiefen Temperaturen zeigen nun, dass es den Sensor an mehreren Stellen packt und die Falle von außen zudrückt.\n\nDas Wissen könnte helfen, neue Süßstoffe auf Basis von Proteinen zu entwickeln.",
+      "quellen": [
+        {
+          "name": "Mirage News (englisch)",
+          "url": "https://www.miragenews.com/fruit-protein-much-sweeter-than-sugar-reveals-1801246/"
+        },
+        {
+          "name": "Brightsurf (englisch)",
+          "url": "https://www.brightsurf.com/news/1GRY2KX8/much-sweeter-than-sugar-fruit-protein-gives-up-secrets.html"
+        }
+      ]
+    },
+    {
+      "id": "ionen-uhr-sekunde",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Uhr aus mehreren Ionen misst schneller genau",
+      "kurz": "Sie erreicht in fünf Minuten die Präzision, für die Cäsium-Uhren viele Stunden brauchen.",
+      "text": "Ein Team am Weizmann-Institut in Israel hat Atomuhren gebaut, die mit mehreren geladenen Atomen zugleich arbeiten. Bisher nutzen die genauesten Uhren dieser Art oft nur ein einziges Ion und müssen deshalb sehr lange messen. Mit neun Kalzium-Ionen lief die Uhr stabiler, ohne an Genauigkeit zu verlieren.\n\nNach etwa fünf Minuten erreichte sie die Präzision von Cäsium-Uhren, die dafür viele Stunden brauchen. Das Team verglich sie mit einer zweiten Uhr aus sechs Strontium-Ionen und bestimmte das Verhältnis beider Frequenzen auf 17 Nachkommastellen. Die Ergebnisse stehen in den Physical Review Letters.\n\nOptische Uhren könnten frühestens 2030 die Grundlage für eine neue Definition der Sekunde werden. Sie helfen auch, das Schwerefeld der Erde zu vermessen.",
+      "quellen": [
+        {
+          "name": "Brightsurf (englisch)",
+          "url": "https://www.brightsurf.com/news/1EOM6YQL/just-a-second.html"
+        }
+      ]
+    }
+  ]
+}
