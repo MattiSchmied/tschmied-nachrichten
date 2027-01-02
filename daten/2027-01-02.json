@@ -1,0 +1,179 @@
+{
+  "format": 1,
+  "datum": "2027-01-02",
+  "erstellt": "2027-01-02T06:33:42+01:00",
+  "ueberblick": "Die USA und Israel greifen den Iran wieder an, Teheran schlägt in der ganzen Golfregion zurück. In Deutschland fehlt neuen Solaranlagen vorerst die Förderung, und Sprit ist seit Neujahr deutlich teurer. Die EU lässt kein russisches Flüssiggas mehr zu.",
+  "punkte": [
+    {
+      "id": "usa-israel-angriff-iran",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 5,
+      "titel": "USA und Israel greifen den Iran erneut an",
+      "kurz": "Nach monatelanger Ruhe fallen wieder Bomben, das Schicksal von Irans oberstem Führer ist unklar.",
+      "text": "Die USA und Israel haben in der Nacht zum Samstag wieder Ziele im Iran angegriffen. Größere Kämpfe hatte es dort seit Monaten nicht gegeben. Israels Armee meldet Angriffe auf Hunderte militärische Ziele. Regierungschef Gadi Eisenkot nennt das iranische Atomprogramm als wichtigstes Ziel, Teheran meldet einen Treffer auf die Atomanlage Fordo und sieht keine Strahlengefahr für die Umgebung.\n\nEin Angriff in Maschhad galt laut US-Medien dem obersten Führer Modschtaba Chamenei. Ob er noch lebt, ist nicht bestätigt. Donald Trump bezifferte die Wahrscheinlichkeit seines Todes auf 50 bis 70 Prozent. Irans Staatsfernsehen meldet den Tod des früheren Atomunterhändlers Said Dschalili.\n\nDer Iran feuerte Raketen und Drohnen auf Israel und auf US-Stützpunkte in der Region. Saudi-Arabien, Kuwait, Katar und Bahrain meldeten abgewehrte Angriffe. In Dubai starb ein Mensch durch Trümmer. Die Lage ändert sich schnell, viele Angaben sind nicht unabhängig geprüft. Stand ist Samstag, 6:30 Uhr.",
+      "einordnung": "Damit ist der Krieg zurück, der im Februar 2026 begann, und er trifft wieder die Golfstaaten.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html"
+        },
+        {
+          "name": "ZDFheute Liveblog",
+          "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html"
+        },
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-january-2-2027"
+        },
+        {
+          "name": "Jerusalem Post bei Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/us-israel-carrying-joint-strikes-222839842.html"
+        }
+      ]
+    },
+    {
+      "id": "eu-verbot-russisches-lng",
+      "bereich": "aussenpolitik",
+      "wichtigkeit": 3,
+      "titel": "EU lässt kein Flüssiggas aus Russland mehr zu",
+      "kurz": "Das Verbot gilt seit Neujahr, zuletzt kamen noch 15 Prozent der LNG-Importe von dort.",
+      "text": "Seit dem 1. Januar darf kein Flüssigerdgas aus Russland mehr in die EU eingeführt werden. Bis November 2026 stammten noch 15 Prozent der LNG-Einfuhren von dort. Nur die USA lieferten mit 63 Prozent mehr. Bis einschließlich Oktober flossen dafür rund 7,5 Milliarden Euro.\n\nDas Verbot soll Moskau Geld für den Krieg gegen die Ukraine entziehen und die EU unabhängiger machen. Das Bundeswirtschaftsministerium sieht die Versorgung in Deutschland nicht gefährdet. Gerät ein Mitgliedstaat ernsthaft in Not, kann die EU-Kommission das Verbot dort befristet aussetzen.",
+      "einordnung": "Der Schritt kommt, während der neue Krieg am Golf eine weitere wichtige Energieregion trifft.",
+      "quellen": [
+        {
+          "name": "WirtschaftsWoche",
+          "url": "https://www.wiwo.de/unternehmen/energie-fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen/100281326.html"
+        },
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+        }
+      ]
+    },
+    {
+      "id": "solar-foerderluecke-eeg",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 4,
+      "titel": "Neue Solaranlagen vorerst ohne Förderung",
+      "kurz": "Das neue EEG gilt seit Neujahr, aber die nötige Genehmigung der EU-Kommission fehlt noch.",
+      "text": "Seit Jahresbeginn gilt das neue Erneuerbare-Energien-Gesetz. Die Regeln zur Förderung dürfen aber noch nicht angewendet werden, weil die EU-Kommission sie nicht genehmigt hat. Die Erlaubnis für das alte Gesetz lief Ende 2026 aus.\n\nWer jetzt eine neue Anlage auf dem Dach in Betrieb nimmt, darf das tun. Der Netzbetreiber kann dafür laut dem Energieverband BDEW vorläufig aber kein Geld zahlen. Stimmt Brüssel rückwirkend zu, käme es später zu Nachzahlungen. Sicher ist das nicht. Das Wirtschaftsministerium rechnet im ersten Quartal mit der Entscheidung. Der Solarverband warnt, dass der Anspruch im schlimmsten Fall dauerhaft verloren gehen könnte.\n\nEigentlich sollen Anlagen bis 20 Kilowatt noch vier Jahre lang eine feste Vergütung über 20 Jahre bekommen. Offen ist auch, ob die für den 1. Februar geplanten Ausschreibungen für Windkraft an Land und Dachanlagen wie vorgesehen laufen.",
+      "einordnung": "Wer eine Anlage plant, trägt bis zur Entscheidung aus Brüssel ein finanzielles Risiko.",
+      "quellen": [
+        {
+          "name": "WirtschaftsWoche",
+          "url": "https://www.wiwo.de/unternehmen/neues-eeg-gilt-ab-januar-eu-genehmigung-fehlt-bei-solaranlagen-droht-foerderluecke/100281364.html"
+        },
+        {
+          "name": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-neues-eeg-gilt-ab-januar-eu-genehmigung-fur-forderung-neuer-solaranlagen-fehlt-noch-16468296.html"
+        }
+      ]
+    },
+    {
+      "id": "cdu-plattform-angriff",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "CDU schaltet Plattform nach Angriff ab",
+      "kurz": "Im Netz der Partei tauchten an Silvester gefälschte Beiträge gegen Kanzler Merz auf.",
+      "text": "Die CDU hat am Silvesterabend ihre interne Plattform CDU plus vorübergehend abgeschaltet. Dort war mehrfach dieselbe Nachricht erschienen, die Kanzler und Parteichef Friedrich Merz kritisierte und indirekt seinen Rücktritt forderte. Sie schien aus Kreisverbänden zu kommen, doch die angeblichen Absender bestreiten das.\n\nDie Partei geht von einem Angriff aus und hat die Behörden informiert. Wer dahintersteckt, ist nicht bekannt. Auch ob Daten abgeflossen sind, geht aus den Berichten nicht hervor.\n\nErst vor wenigen Tagen wurden zwei weitere Angriffe bekannt. Sie trafen einen Newsletter-Dienst, den auch das Bundesumweltministerium nutzt, und einen Dienstleister mehrerer Landtage. Ein Zusammenhang ist nicht belegt.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/cyberkriminalitaet-hacker-attackieren-interne-plattform-der-cdu/100281390.html"
+        },
+        {
+          "name": "Handelsblatt Newsblog",
+          "url": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cyberangriffe-treffen-politik-landtage-und-cdu-betroffen/100137034.html"
+        }
+      ]
+    },
+    {
+      "id": "spritpreise-sprung",
+      "bereich": "innenpolitik",
+      "wichtigkeit": 3,
+      "titel": "Sprit kostet nach Rabattende 17 Cent mehr",
+      "kurz": "Der Steuervorteil ist weg, ein täglicher Höchstpreis gilt erst ab Mittwochmittag.",
+      "text": "Benzin und Diesel sind zu Neujahr sprunghaft teurer geworden. Laut ADAC stiegen die Preise über Nacht im Schnitt um fast 17 Cent je Liter. Das entspricht der Steuersenkung, die Ende Dezember auslief. Um 8:15 Uhr kostete Super E10 im Schnitt 2,053 Euro und Diesel 2,256 Euro, am späten Nachmittag waren es 1,99 und 2,21 Euro. Am Feiertag meldete nur etwa die Hälfte der Tankstellen Preise.\n\nAuch die Regel, Preise nur einmal am Tag um 12 Uhr zu erhöhen, ist entfallen. Am Dienstag veröffentlicht das Bundeskartellamt die ersten bundesweiten Höchstpreise. Sie gelten ab Mittwoch, 6. Januar, um 12 Uhr und folgen einer festen Formel aus Großhandelspreis, Marge und Steuer. An der Autobahn liegt die Grenze 35 Cent höher.\n\nDie Verordnung läuft zunächst bis Ende April. Fachleute erwarten laut ZDF keine große Entlastung, am ehesten dürfte der Deckel Preisspitzen treffen.",
+      "quellen": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/adac-spritpreise-steigen-am-morgen-um-knapp-17-cent/100281378.html"
+        },
+        {
+          "name": "Bundeskartellamt",
+          "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_28_2026_Spritpreisdeckel.html"
+        }
+      ]
+    },
+    {
+      "id": "schlaganfall-kuehlung",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 4,
+      "titel": "Schlaganfall: Kühlen hilft nicht eindeutig",
+      "kurz": "Zwei Studien prüften kalte Kochsalzlösung im Gehirn und kommen zu verschiedenen Ergebnissen.",
+      "text": "Nach einem schweren Schlaganfall können Ärzte das Gerinnsel per Katheter entfernen. Trotzdem bleibt fast die Hälfte der Behandelten dauerhaft eingeschränkt. Zwei Studien aus China haben geprüft, ob es hilft, das Gehirn dabei mit 4 Grad kalter Kochsalzlösung zu kühlen. Beide sind im Fachblatt JAMA erschienen.\n\nIn der ersten mit 262 Erkrankten kamen nach 90 Tagen 54,7 Prozent im Alltag allein zurecht. Mit Lösung bei Raumtemperatur waren es 39,8 Prozent. In der zweiten mit 258 Erkrankten lag der Wert bei 50,8 Prozent, ohne jede Spülung bei 46,9 Prozent. Dieser Unterschied ist statistisch nicht gesichert.\n\nHirnblutungen waren mit Kühlung in beiden Studien seltener, und die Sterblichkeit stieg nicht. Klären könnte die Frage eine unabhängige Studie, die alle drei Verfahren direkt vergleicht.",
+      "einordnung": "Die Methode wäre einfach, für den breiten Einsatz reichen die Belege aber noch nicht.",
+      "quellen": [
+        {
+          "name": "Medical Xpress (englisch)",
+          "url": "https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html"
+        }
+      ]
+    },
+    {
+      "id": "bakterien-innere-uhr",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Bakterien verstellen die innere Uhr von Zellen",
+      "kurz": "Schon abgetötete Keime verschoben den Takt von Mauszellen um Stunden.",
+      "text": "Nicht nur Licht stellt die innere Uhr. Ein Team um Jacqueline Kimmey von der Universität in Santa Cruz zeigt in Science Advances, dass auch Bakterien den Takt von Zellen und Gewebe der Maus verschieben, und zwar um Stunden. Alle getesteten Arten hatten diese Wirkung, darunter Pneumokokken und E. coli.\n\nDie Keime müssen dafür nicht leben, Bestandteile abgetöteter Bakterien reichen aus. Sie lassen die Menge des Proteins PER2 rasch ansteigen, das zum Kern der inneren Uhr gehört. Der Effekt trat auch bei einer Pflanze und einer Alge auf. Kamen die Signale täglich im gleichen Rhythmus, blieb der Takt der Zellen stabiler.\n\nEntdeckt wurde das durch Zufall, denn die Probe war als Kontrolle ohne Wirkung gedacht. Ob es beim Menschen genauso ist, wurde nicht untersucht.",
+      "quellen": [
+        {
+          "name": "Phys.org (englisch)",
+          "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+        },
+        {
+          "name": "BrightSurf (englisch)",
+          "url": "https://www.brightsurf.com/news/1WRD0K9L/microbe-exposure-resets-the-circadian-clock-in-cells-across-kingdoms.html"
+        }
+      ]
+    },
+    {
+      "id": "verkalkung-gleicher-anfang",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Verkalkungen im Körper beginnen gleich",
+      "kurz": "In Niere, Herzklappe und Brust stehen am Anfang winzige Kügelchen aus Kalziumphosphat.",
+      "text": "Kalk in der Niere, in Herzklappen und in der Brust entsteht offenbar nach demselben Muster. Das berichtet ein Team um Bruce Fouke von der Universität Illinois in Science Advances. Am Anfang stehen winzige Kügelchen aus ungeordnetem Kalziumphosphat. Sie verschmelzen, ändern ihre Form und werden schließlich zu Kristallen.\n\nWie groß die Ablagerungen werden, hängt vom Gewebe ab. Nierensteine lösen sich zwischendurch teilweise auf und wachsen dann weiter, sie sind also nicht so starr wie lange gedacht. Beteiligt waren auch die Mayo-Klinik und die Universität von Kalifornien in Los Angeles.\n\nDas Team hofft, das Verschmelzen der Kügelchen künftig zu verhindern. Ein solches Mittel gibt es noch nicht, mögliche Wirkstoffe sollen erst im Labor getestet werden.",
+      "quellen": [
+        {
+          "name": "Medical Xpress (englisch)",
+          "url": "https://medicalxpress.com/news/2026-12-calcifications-body-tissues-driven-universal.html"
+        },
+        {
+          "name": "BrightSurf (englisch)",
+          "url": "https://www.brightsurf.com/news/8X5R9ME1/calcifications-in-body-tissues-driven-by-universal-pathology.html"
+        }
+      ]
+    },
+    {
+      "id": "antarktis-meereis-schwefel",
+      "bereich": "wissenschaft",
+      "wichtigkeit": 3,
+      "titel": "Antarktis: Eisbruch ließ Algen aufblühen",
+      "kurz": "Danach stieg ein schwefelhaltiges Gas in der Luft auf mehr als das Dreifache.",
+      "text": "Im Südsommer 2021/22 zerbrach an der Antarktischen Halbinsel plötzlich das Festeis in der Larsen-B-Bucht. So heißt Meereis, das fest mit der Küste verbunden ist. Ein Team um Eunho Jang beschreibt in Science Advances, was danach geschah.\n\nDurch den Zerfall gelangten demnach Nährstoffe ins Wasser, und winzige Algen vermehrten sich stark. Dabei entstand viel Dimethylsulfid, ein Gas aus dem Meer, das Schwefel in die Luft bringt. Die Messwerte stiegen auf über 2 Teile pro Milliarde. Das war mehr als dreimal so viel wie in den Sommern 2018/19 und 2019/20.\n\nDie Studie stützt sich auf Messungen am Boden und auf Satellitendaten. Verglichen wurde allerdings nur mit zwei früheren Sommern.",
+      "einordnung": "Die Arbeit zeigt, dass örtlicher Eisverlust den Schwefelkreislauf der Erde beeinflussen kann.",
+      "quellen": [
+        {
+          "name": "BrightSurf (englisch)",
+          "url": "https://www.brightsurf.com/news/LMJY35EL/antarcticas-fast-ice-collapse-in-20212022-caused-a-phytoplankton-bloom-substantially-boosting-sulfur-emissions.html"
+        }
+      ]
+    }
+  ]
+}
